@@ -1,0 +1,6259 @@
+kod_obec,nazev,pocet_obyv
+500011,Želechovice nad Dřevnicí,1898
+500020,Petrov nad Desnou,1268
+500046,Libhošť,1799
+500062,Krhová,2198
+500071,Poličná,1801
+500101,Bražec,265
+500127,Doupovské Hradiště,165
+500135,Kozlov,269
+500151,Luboměř pod Strážnou,118
+500160,Město Libavá,571
+500194,Polná na Šumavě,215
+500259,Veřovice,2011
+500291,Vřesina,2903
+500496,Olomouc,105776
+500526,Bělkovice-Lašťany,2338
+500623,Bílá Lhota,1169
+500801,Blatec,663
+500852,Bohuňovice,2571
+500861,Bouzov,1548
+500879,Bystročice,869
+501476,Dlouhá Loučka,2010
+501646,Dolany,3001
+501751,Drahanovice,1849
+501794,Dub nad Moravou,1656
+501841,Grygov,1582
+502146,Hlubočky,4281
+502235,Hněvotín,1932
+502405,Hnojice,656
+502545,Horka nad Moravou,2707
+502839,Cholina,720
+503142,Jívová,639
+503304,Kožušany-Tážaly,881
+503410,Žitovlice,211
+503444,Litovel,9653
+503622,Luká,903
+503657,Lutín,3198
+503738,Majetín,1206
+503916,Kostelec,633
+503941,Libavá,0
+504246,Mladeč,727
+504301,Dřenice,417
+504441,Náklo,1511
+504505,Náměšť na Hané,2234
+504785,Paseka,1305
+504807,Lány,302
+504921,Třibřichy,280
+504955,Dvakačovice,228
+505005,Bítovany,445
+505013,Příkazy,1339
+505030,Dolní Bezděkov,283
+505081,Senice na Hané,1792
+505099,Červená Hora,191
+505111,Slatinice,1597
+505145,Březová nad Svitavou,1583
+505161,Štěpánov,3608
+505188,Šternberk,13521
+505218,Šumvald,1682
+505269,Těšetice,1361
+505293,Troubelice,1872
+505366,Tršice,1924
+505391,Bělá u Jevíčka,360
+505501,Újezd,1544
+505528,Jenčice,348
+505587,Uničov,11441
+505609,Velká Bystřice,3844
+505650,Velký Týnec,3270
+505668,Velký Újezd,1435
+505781,Zápy,981
+505862,Žerotín,463
+505927,Opava,57015
+506192,Bohuslavice,1815
+506214,Bolatice,4643
+506320,Brumovice,1565
+506451,Březová,1440
+506460,Budišov nad Budišovkou,2856
+506486,Boží Dar,279
+506494,Nové Hamry,357
+506621,Čichalov,171
+506664,Skořice,287
+506699,Otmarov,398
+506702,Dolní Benešov,3977
+506711,Dolní Lhota,1558
+506729,Dvorce,212
+506737,Chvalčov,1658
+506753,Háj ve Slezsku,3306
+506761,Alojzov,259
+506770,Seloutky,537
+507016,Hlučín,13680
+507091,Nýdek,2104
+507105,Hněvošice,1026
+507113,Holasovice,1391
+507181,Pržno,1099
+507237,Komorní Lhotka,1547
+507261,Hrabyně,1118
+507270,Hradec nad Moravicí,5542
+507334,Chuchelná,1303
+507377,Jakartovice,1072
+507423,Janovice,2056
+507458,Košařiska,384
+507504,Kobeřice,3278
+507547,Milíkov,1357
+507580,Kravaře,6849
+507610,Doňov,77
+507628,Pleše,183
+507644,Újezdec,69
+507652,Višňová,99
+507695,Záhoří,114
+507717,Peč,473
+507733,Březina,122
+507784,Ratiboř,203
+507920,Litultovice,933
+507971,Ludgeřovice,5078
+508004,Roseč,224
+508128,Markvartovice,2240
+508144,Melč,671
+508152,Střížovice,568
+508357,Kostelní Vydří,158
+508373,Mokré Lazce,1183
+508501,Lužnice,434
+508683,Záblatí,107
+509078,Plavsko,485
+509108,Kostelní Radouň,305
+509116,Červený Hrádek,198
+509141,Dvory nad Lužnicí,393
+509191,Cep,203
+509388,Arneštovice,85
+509418,Bořetín,110
+509574,Oldřišov,1490
+509612,Otice,1525
+509621,Předotice,604
+509647,Píšť,2150
+509736,Pustá Polom,1358
+509752,Křižanov,99
+509841,Raduň,1192
+510068,Čečelovice,196
+510131,Skřipov,1028
+510289,Slavkov,2189
+510297,Služovice,859
+510343,Stěbořice,1465
+510378,Sudice,656
+510432,Šilheřovice,1606
+510483,Štěpánkovice,3261
+510491,Štítina,1296
+510556,Láz,299
+510645,Kojatín,92
+510882,Velká Polom,2219
+510891,Velké Heraltice,1655
+510939,Velké Hoštice,1878
+510980,Ocmanice,331
+511021,Vítkov,5634
+511081,Sedlec,249
+511161,Vršovice,525
+511242,Vícenice u Náměště nad Oslavou,426
+511307,Rácovice,125
+511382,Přerov,42372
+511412,Oslavička,134
+511587,Josefov,430
+511633,Bocanovice,509
+511935,Bukovec,1400
+511951,Dolní Lomná,942
+511986,Horní Lomná,388
+512028,Písek,1910
+512176,Hrádek,1943
+512184,Metylovice,1824
+512192,Horní Domaslavice,1089
+512231,Bělotín,1893
+512281,Beňov,675
+512401,Bezuchov,192
+512532,Bochoř,1008
+512745,Těškovice,833
+512800,Brodek u Přerova,1883
+512826,Buk,380
+512869,Strahovice,915
+512877,Býškovice,377
+512893,Nové Lublice,191
+512907,Kyjovice,888
+512923,Chlebičov,1214
+512974,Bělá,673
+512982,Citov,544
+512991,Drnek,187
+513032,Kamenný Most,418
+513041,Lhota,664
+513059,Čelechovice,130
+513067,Černotín,809
+513075,Hobšovice,369
+513105,Dobrčice,234
+513113,Malé Přítočno,300
+513130,Dolany,302
+513148,Polní Voděrady,214
+513164,Ždánice,372
+513181,Dománovice,112
+513199,Dolní Újezd,1269
+513202,Zalešany,110
+513211,Domaželice,534
+513229,Dřevohostice,1488
+513237,Polní Chrčice,187
+513261,Žabonosy,266
+513270,Lipec,188
+513288,Mrzky,175
+513369,Přehvozdí,336
+513393,Přistoupim,466
+513415,Kbel,217
+513423,Pašinka,351
+513431,Chýnice,441
+513458,Vestec,3340
+513482,Vysoký Újezd,191
+513491,Horní Moštěnice,1720
+513504,Dlouhá Lhota,469
+513512,Zduchovice,316
+513521,Lešetice,234
+513539,Velká Lečice,199
+513547,Příčovy,369
+513555,Kotenčice,219
+513571,Občov,216
+513580,Hudčice,269
+513628,Klokočná,299
+513636,Hrabůvka,347
+513644,Zlatá,431
+513661,Nová Ves,411
+513695,Horní Smržov,134
+513709,Roubanina,122
+513717,Urbanice,323
+513733,Hradčany,345
+513750,Hranice,18390
+513768,Hustopeče nad Bečvou,1776
+513873,Jindřichov,498
+513890,Skalka u Doks,181
+514047,Klokočí,257
+514055,Kojetín,5903
+514152,Kokory,1107
+514161,Luka,98
+514195,Ždírec,123
+514276,Pertoltice pod Ralskem,457
+514446,Lazníčky,180
+514471,Lazníky,553
+514497,Lhota,350
+514527,Lhotka,68
+514705,Lipník nad Bečvou,8184
+514772,Lipová,262
+514802,Líšná,260
+515191,Lobodice,715
+515329,Malhotice,370
+515418,Milenov,436
+515477,Milotice nad Bečvou,316
+515787,Nelešovice,199
+515825,Oldřichov,111
+516201,Opatovice,811
+516350,Oprostovice,86
+516619,Osek nad Bečvou,1383
+516635,Paršovice,390
+516686,Partutovice,537
+516694,Pavlovice u Přerova,733
+516864,Podolí,204
+516899,Polkovice,515
+516911,Polom,310
+517101,Potštát,1257
+517151,Prosenice,811
+517208,Provodovice,162
+517224,Přestavlky,253
+517275,Radíkov,163
+517321,Radkova Lhota,207
+517437,Radkovy,148
+517445,Radotín,177
+517534,Radslavice,1147
+517569,Radvanice,279
+517585,Rakov,410
+517607,Rokytnice,1551
+517615,Rouské,273
+517666,Říkovice,473
+517747,Skalička,676
+517836,Sobíšky,154
+517844,Soběchleby,613
+517887,Stará Ves,624
+517909,Střítež nad Ludinou,880
+518026,Sušice,321
+519031,Teplice nad Bečvou,441
+519146,Tovačov,2515
+519651,Troubky,2051
+520047,Tučín,439
+520306,Ústí,547
+520420,Veselíčko,933
+521531,Všechovice,909
+522775,Zámrsky,234
+523453,Žákovice,247
+523640,Želatovice,532
+523704,Šumperk,25598
+523917,Bělá pod Pradědem,1760
+524891,Bernartice,870
+525227,Bílá Voda,367
+525588,Bludov,3060
+525804,Bohdíkov,1295
+525880,Bohuslavice,505
+525979,Bohutín,784
+526169,Branná,294
+526622,Rohozec,315
+528196,Podveky,209
+529303,Benešov,17400
+529451,Bystřice,4759
+529478,Čakov,131
+529486,Čechtice,1439
+529516,Čerčany,3192
+529524,Čejkovice,29
+529532,Červený Újezd,351
+529541,Český Šternberk,190
+529559,Dobrovítov,133
+529567,Čtyřkoly,810
+529575,Medonosy,155
+529583,Tupadly,162
+529591,Sedlec,267
+529605,Rokytá,379
+529613,Josefův Důl,472
+529621,Divišov,1852
+529630,Kostomlátky,330
+529648,Dolní Kralovice,928
+529656,Pětihosty,285
+529664,Těchařovice,44
+529672,Bezděkov pod Třemšínem,164
+529681,Koupě,119
+529699,Velká Chmelištná,58
+529702,Heřmaničky,756
+529711,Drahouš,81
+529729,Kvítkovice,141
+529737,Hulice,286
+529745,Hvězdonice,347
+529753,Dívčí Kopy,66
+529761,Žďár,126
+529770,Chlum,123
+529788,Chmelná,164
+529796,Chocerady,1388
+529818,Chotýšany,675
+529826,Čelistná,93
+529834,Mezná,172
+529842,Jankov,930
+529851,Javorník,151
+529869,Důl,52
+529877,Okrouhlá,68
+529885,Stehlovice,88
+529893,Nicov,89
+529907,Keblov,188
+529915,Vrbice,62
+529923,Žárovná,121
+529931,Kondrac,532
+529940,Kozmice,432
+529958,Krhanice,1163
+529966,Buzice,176
+529974,Krňany,513
+529982,Chlum,205
+529991,Křečovice,822
+530000,Křivsoudov,477
+530018,Březí,64
+530026,Kuňovice,84
+530034,Stožice,496
+530042,Katov,69
+530051,Lešany,915
+530069,Libež,292
+530085,Bukovník,69
+530093,Loket,626
+530107,Louňovice pod Blaníkem,669
+530115,Maršovice,795
+530123,Dobršín,108
+530131,Přestavlky,230
+530140,Milínov,227
+530158,Mezno,388
+530166,Miličín,894
+530174,Miřetice,244
+530182,Žákava,494
+530191,Mnichovice,220
+530204,Mrač,882
+530212,Načeradec,1134
+530221,Hněvnice,131
+530239,Bílov,93
+530247,Potvorov,133
+530263,Nespeky,825
+530271,Sedlec,112
+530280,Vysoká Libyně,218
+530298,Netvořice,1207
+530301,Neustupov,566
+530310,Neveklov,2786
+530328,Čerňovice,209
+530336,Pláně,280
+530344,Olbramovice,1406
+530352,Ostředek,478
+530361,Kařízek,52
+530379,Drahoňův Újezd,137
+530387,Radvanec,280
+530395,Janská,231
+530409,Petroupim,381
+530417,Doubice,113
+530425,Dalešice,231
+530433,Kunratice,360
+530441,Poříčí nad Sázavou,1683
+530450,Postupice,1484
+530468,Dlouhý Most,1029
+530476,Pravonín,574
+530484,Jeřmanice,686
+530492,Přestavlky u Čerčan,444
+530506,Miřejovice,220
+530514,Psáře,151
+530522,Rabyně,299
+530531,Radošovice,416
+530549,Rataje,170
+530557,Kozly,142
+530565,Želkovice,97
+530573,Sedlec-Prčice,3012
+530581,Čeradice,310
+530590,Libočany,545
+530603,Zálužice,99
+530611,Smilkov,263
+530620,Přestanov,637
+530638,Soběhrdy,469
+530646,Hurtova Lhota,247
+530654,Vysoká,266
+530662,Ždírec,128
+530671,Pšánky,71
+530689,Struhařov,1034
+530697,Úherčice,131
+530701,Střezimíř,312
+530719,Studený,106
+530727,Brníčko,634
+530735,Staré Hrady,201
+530743,Bílkovice,227
+530751,Tehov,344
+530760,Teplýšovice,556
+530778,Tichonice,213
+530786,Říkov,252
+530794,Trnávka,213
+530808,Královec,197
+530816,Trhový Štěpánov,1535
+530824,Velenov,266
+530832,Brambory,115
+530841,Týnec nad Sázavou,5827
+530859,Semtěš,274
+530867,Veliš,362
+530875,Starkoč,155
+530883,Vlašim,11642
+530891,Vojkov,491
+530905,Votice,4850
+530913,Vracovice,405
+530921,Vranov,438
+530930,Štipoklasy,139
+530948,Vrchotovy Janovice,1082
+530956,Opatovice I,184
+530964,Bludov,25
+530972,Třebětín,115
+530981,Třebešice,317
+530999,Močovice,423
+531006,Ludíkov,353
+531014,Vodranty,77
+531022,Zdislavice,518
+531031,Kamberk,176
+531049,Zvěstov,425
+531057,Beroun,22040
+531065,Souňov,155
+531073,Běštín,333
+531081,Broumy,999
+531090,Březová,347
+531103,Bubovice,584
+531111,Bernardov,169
+531120,Bzová,473
+531138,Cerhovice,1196
+531146,Drahelčice,1654
+531154,Drozdov,821
+531162,Felbabka,310
+531171,Hlásná Třebaň,1265
+531189,Hořovice,8268
+531197,Hlízov,677
+531201,Hostomice,1968
+531219,Hředle,408
+531227,Hudlice,1270
+531235,Hvozdec,272
+531243,Hýskov,2299
+531251,Chaloupky,522
+531260,Dolní Pohleď,128
+531278,Paběnice,226
+531286,Bratčice,421
+531294,Chyňava,1930
+531308,Jivina,206
+531316,Karlštejn,842
+531324,Komárov,2471
+531332,Koněprusy,263
+531341,Drobovice,397
+531359,Horky,401
+531367,Adamov,135
+531375,Kublov,683
+531383,Schořov,92
+531391,Sudějov,83
+531405,Kobylnice,212
+531413,Hraběšín,111
+531421,Šebestěnice,82
+531430,Horka I,414
+531448,Libomyšl,660
+531456,Liteň,1285
+531464,Loděnice,2081
+531472,Lochovice,1382
+531481,Horušice,169
+531499,Hostín,315
+531502,Liblice,505
+531511,Zlončice,628
+531529,Měňany,310
+531537,Mezouň,608
+531545,Mořina,956
+531553,Konětopy,347
+531561,Tuhaň,865
+531570,Dobřeň,172
+531588,Neumětely,605
+531596,Nižbor,2166
+531600,Nový Jáchymov,754
+531618,Nučice,2495
+531626,Olešná,472
+531634,Osek,867
+531642,Osov,331
+531651,Kanina,108
+531669,Otročiněves,518
+531677,Lobeč,171
+531685,Podluhy,685
+531693,Praskolesy,919
+531707,Nosálov,181
+531715,Rpety,496
+531723,Rudná,5643
+531731,Stránka,215
+531740,Skuhrov,594
+531758,Srbsko,576
+531766,Stašov,494
+531774,Kadlín,151
+531782,Suchomasty,550
+531791,Svatá,533
+531804,Svatý Jan pod Skalou,214
+531812,Svinaře,985
+531821,Tachlovice,983
+531839,Tetín,880
+531847,Tlustice,1111
+531855,Tmaň,1289
+531863,Nedomice,390
+531871,Jeviněves,277
+531880,Trubská,201
+531898,Lhotka,334
+531901,Újezd,691
+531910,Velký Chlumec,440
+531928,Hostín u Vojkovic,346
+531936,Vidim,131
+531944,Vráž,1282
+531952,Všeradice,505
+531961,Vysoký Újezd,2019
+531979,Zadní Třebaň,992
+531987,Dolní Zimoř,104
+531995,Zaječov,1523
+532002,Záluží,517
+532011,Zdice,4214
+532029,Žebrák,2289
+532037,Chrášťany,253
+532045,Chlístov,475
+532053,Kladno,72324
+532061,Václavice,653
+532070,Běloky,190
+532088,Beřovice,431
+532096,Borovnice,92
+532100,Blevice,291
+532118,Brandýsek,2355
+532126,Braškov,1150
+532134,Ješetice,124
+532142,Bratronice,999
+532151,Drahňovice,118
+532169,Buštěhrad,4095
+532177,Tuřany,745
+532185,Cvrčovice,787
+532193,Lštění,554
+532207,Černuc,1046
+532215,Červený Újezd,1674
+532223,Doksy,1773
+532231,Slověnice,50
+532258,Litichovice,75
+532266,Všechlapy,117
+532274,Družec,1104
+532282,Dřetovice,466
+532291,Dřínov,342
+532304,Třebešice,115
+532312,Horní Bezděkov,736
+532321,Hořešovice,264
+532339,Hospozín,596
+532347,Hostouň,1661
+532355,Hradečno,552
+532363,Hrdlív,515
+532371,Hřebeč,2226
+532380,Blažejovice,103
+532398,Chržín,319
+532401,Jarpice,324
+532410,Jedomělice,459
+532428,Jemníky,307
+532436,Snět,90
+532444,Kačice,1250
+532452,Kamenné Žehrovice,1650
+532461,Klobuky,1047
+532479,Kmetiněves,310
+532487,Knovíz,605
+532495,Koleč,624
+532509,Šetějovice,72
+532517,Kvílice,89
+532525,Kyšice,628
+532533,Ledce,515
+532541,Tomice,125
+532550,Ratměřice,316
+532568,Bernartice,223
+532576,Libušín,3667
+532584,Lidice,569
+532592,Tisem,224
+532606,Choratice,64
+532614,Vodslivy,104
+532622,Makotřasy,553
+532631,Malé Kyšice,575
+532649,Popovice,302
+532657,Malíkovice,391
+532665,Neuměřice,453
+532673,Olovnice,587
+532681,Otvovice,809
+532690,Ctiboř,181
+532711,Pavlov,258
+532720,Pchery,2037
+532738,Pletený Újezd,710
+532746,Děkanovice,62
+532754,Podlešín,393
+532762,Pozdeň,465
+532771,Přelíc,408
+532789,Ptice,1035
+532797,Řisuty,435
+532801,Sazená,364
+532819,Slaný,17328
+532827,Slatina,649
+532835,Smečno,2027
+532843,Dunice,68
+532851,Stehelčeves,1159
+532860,Stochov,5473
+532878,Chleby,50
+532886,Chářovice,234
+532894,Bušín,384
+532908,Svinařov,737
+532916,Šlapanice,210
+532924,Bukovany,832
+532932,Hradiště,35
+532941,Řimovice,234
+532959,Třebichovice,618
+532967,Třebíz,245
+532975,Třebusice,531
+532983,Tuchlovice,2830
+532991,Úhonice,1304
+533009,Uhy,414
+533017,Unhošť,5385
+533025,Velká Dobrá,1835
+533033,Velké Přítočno,1140
+533041,Velvary,3128
+533050,Vinařice,2170
+533068,Vraný,823
+533076,Pavlovice,282
+533084,Kladruby,292
+533092,Zákolany,652
+533106,Trubín,588
+533114,Zlonice,2370
+533122,Zvoleněves,927
+533149,Žilina,863
+533157,Žižice,763
+533165,Kolín,34160
+533173,Barchovice,262
+533181,Bečváry,1088
+533190,Bělušice,322
+533203,Králův Dvůr,10848
+533211,Břežany I,320
+533220,Břežany II,944
+533238,Býchory,711
+533246,Cerhenice,1941
+533254,Černé Voděrady,377
+533262,Červené Pečky,2062
+533271,Český Brod,7666
+533289,Dobřichov,794
+533297,Dolní Chvatliny,504
+533301,Doubravčice,1456
+533319,Malá Víska,114
+533327,Horní Kruty,502
+533335,Lhotka,368
+533343,Chotutice,503
+533351,Chrášťany,774
+533360,Jestřabí Lhota,544
+533378,Jevany,894
+533386,Klučov,1128
+533394,Konárovice,979
+533408,Kořenice,618
+533416,Kostelec nad Černými lesy,4232
+533424,Kouřim,2021
+533432,Kozojedy,1018
+533441,Krakovany,948
+533459,Krupá,416
+533467,Křečhoř,582
+533475,Libenice,327
+533483,Libodřice,324
+533491,Černá Voda,554
+533505,Lošany,343
+533513,Malotice,373
+533521,Nebovidy,784
+533530,Nová Ves I,1404
+533548,Nučice,398
+533556,Ohaře,330
+533564,Oleška,1001
+533572,Ovčáry,930
+533581,Plaňany,1979
+533599,Polepy,660
+533602,Nenačovice,331
+533611,Přišimasy,905
+533629,Radim,1216
+533637,Radovesnice I,387
+533645,Radovesnice II,518
+533653,Ratboř,560
+533661,Rostoklaty,674
+533670,Chrustenice,1105
+533688,Dlouhomilov,476
+533696,Skvrňov,226
+533700,Starý Kolín,1720
+533718,Stříbrná Skalice,1586
+533726,Svojšice,531
+533734,Tismice,603
+533742,Toušice,376
+533751,Třebovle,559
+533769,Tři Dvory,997
+533777,Tuchoraz,693
+533785,Tuklaty,1104
+533793,Korno,125
+533807,Týnec nad Labem,2246
+533815,Uhlířská Lhota,353
+533823,Veletov,271
+533831,Velim,2235
+533840,Velký Osek,2666
+533858,Veltruby,1490
+533866,Vitice,1213
+533874,Vlkančice,250
+533882,Volárna,564
+533891,Vrbčany,441
+533904,Vyžlovka,836
+533912,Mořinka,170
+533921,Zásmuky,2186
+533939,Lážovice,110
+533947,Žiželice,1938
+533955,Kutná Hora,22273
+533963,Skřipel,141
+533971,Bílé Podolí,611
+533980,Bohdaneč,455
+533998,Církvice,1328
+534005,Čáslav,10609
+534013,Černíny,429
+534021,Červené Janovice,663
+534030,Čestín,478
+534048,Vižina,280
+534056,Horka II,415
+534064,Hostovlice,252
+534072,Kotopeky,304
+534081,Chabeřice,284
+534099,Chlístovice,786
+534102,Chotusice,834
+534111,Otmíče,194
+534129,Kácov,806
+534137,Kluky,557
+534145,Bykoš,254
+534153,Krchleby,411
+534161,Křesetice,751
+534170,Ledečko,243
+534188,Malešov,1076
+534196,Svatý Mikuláš,987
+534200,Miskovice,1179
+534218,Málkov,122
+534226,Nepoměřice,220
+534234,Vinařice,104
+534242,Nové Dvory,942
+534251,Okřesaneč,223
+534269,Nesvačily,179
+534277,Onomyšl,361
+534285,Podbrdy,251
+534293,Soběšín,184
+534307,Pertoltice,171
+534315,Petrovice I,311
+534323,Petrovice II,158
+534331,Potěhy,647
+534340,Rašovice,438
+534358,Rataje nad Sázavou,567
+534366,Řendějov,252
+534374,Samopše,218
+534382,Sázava,3918
+534391,Slavošov,146
+534404,Lužce,148
+534412,Staňkovice,263
+534421,Bavoryně,441
+534439,Suchdol,1128
+534447,Chodouň,727
+534455,Chlustina,268
+534463,Točník,270
+534471,Záhornice,429
+534480,Tupadly,691
+534498,Uhlířské Janovice,3151
+534501,Úmonín,546
+534510,Úžice,744
+534528,Vavřinec,595
+534536,Vidice,281
+534544,Vinaře,270
+534552,Vlačice,261
+534561,Vlastějovice,472
+534579,Vlkaneč,638
+534587,Vrdy,3173
+534595,Záboří nad Labem,837
+534609,Zbizuby,516
+534617,Zbraslavice,1430
+534625,Zbýšov,615
+534633,Zruč nad Sázavou,4888
+534641,Žáky,419
+534650,Žehušice,910
+534668,Žleby,1443
+534676,Mělník,20727
+534684,Borek,342
+534692,Újezd u Boskovic,464
+534706,Chroustov,200
+534714,Býkev,590
+534722,Byšice,1470
+534731,Cítov,1322
+534749,Čečelice,715
+534757,Seletice,220
+534765,Dolní Beřkovice,1597
+534773,Dřínov,515
+534781,Dřísy,1117
+534790,Horní Počaply,1252
+534803,Hořín,961
+534811,Podhradí,200
+534820,Chlumín,494
+534838,Chorušice,566
+534846,Chvatěruby,598
+534854,Hořany,169
+534862,Zvěřínek,311
+534871,Velenka,383
+534889,Starý Vestec,238
+534897,Kly,1801
+534901,Kokořín,404
+534919,Netřebice,253
+534927,Dubicko,1134
+534935,Kostelec nad Labem,4580
+534943,Kouty,336
+534951,Kralupy nad Vltavou,19439
+534960,Křenek,328
+534978,Ledčice,711
+534986,Lhota,535
+534994,Choťovice,258
+535001,Liběchov,1082
+535010,Běleč,314
+535028,Lužec nad Vltavou,1546
+535036,Malý Újezd,1170
+535044,Mělnické Vtelno,1025
+535052,Mšeno,1465
+535061,Nebužely,416
+535079,Nelahozeves,2260
+535087,Neratovice,16868
+535095,Loucká,141
+535109,Královice,280
+535117,Nová Ves,1063
+535125,Bílichov,215
+535133,Obříství,1735
+535141,Ovčáry,524
+535150,Hořešovičky,137
+535168,Řepín,724
+535176,Planá,265
+535184,Tichov,347
+535192,Spomyšl,597
+535206,Dobrá Voda u Českých Budějovic,2704
+535214,Střemy,504
+535222,Tišice,2616
+535231,Ostrolovský Újezd,186
+535249,Dasný,357
+535257,Úžice,1161
+535265,Velký Borek,1195
+535273,Veltrusy,2336
+535281,Mydlovary,305
+535290,Vojkovice,1056
+535303,Vraňany,1021
+535311,Všestudy,437
+535320,Všetaty,2541
+535338,Vysoká,925
+535346,Plav,438
+535354,Zálezlice,457
+535362,Záryby,1150
+535371,Nákří,229
+535389,Zlosyň,492
+535397,Želízy,528
+535401,Bošilec,220
+535419,Mladá Boleslav,48901
+535427,Bakov nad Jizerou,5417
+535435,Neplachov,371
+535443,Bělá pod Bezdězem,4908
+535451,Benátky nad Jizerou,8047
+535460,Hradce,118
+535478,Bezno,1003
+535486,Bítouchov,433
+535494,Úsilné,490
+535508,Boreč,286
+535516,Boseň,536
+535524,Hosty,169
+535532,Hanušovice,2975
+535541,Čakov,310
+535559,Brodce,1136
+535567,Březina,440
+535575,Habří,127
+535583,Březno,1099
+535591,Zvíkov,264
+535605,Bukovno,816
+535613,Hvozdec,141
+535621,Čachovice,900
+535630,Čistá,897
+535648,Nová Ves,785
+535656,Dlouhá Lhota,494
+535664,Doubravice,339
+535672,Dobrovice,3730
+535681,Borovnice,164
+535699,Petříkov,313
+535702,Dolní Bousov,3048
+535711,Dolní Krupá,244
+535729,Dolní Slivno,400
+535737,Vidov,600
+535745,Domousnice,310
+535753,Hůry,612
+535761,Jivno,434
+535770,Horní Studénky,349
+535788,Dubičné,422
+535796,Vráto,512
+535800,Libníč,597
+535818,Horky nad Jizerou,641
+535826,Adamov,1053
+535834,Horní Bukovina,283
+535842,Mokrý Lom,109
+535851,Hlavatce,152
+535869,Hrdlořezy,780
+535877,Komařice,372
+535885,Hoštejn,447
+535893,Vitín,495
+535907,Chotýčany,266
+535915,Vlkov,49
+535923,Chocnějovice,428
+535931,Chotětov,1468
+535940,Mazelov,233
+535958,Drahotěšice,339
+535966,Jabkenice,504
+535974,Jivina,514
+535982,Kamenná,346
+535991,Pištín,679
+536008,Katusice,853
+536016,Zahájí,463
+536024,Klášter Hradiště nad Jizerou,1040
+536032,Strýčice,53
+536041,Kněžmost,2381
+536059,Břehov,178
+536067,Kochánky,519
+536075,Hartmanice,194
+536083,Velenice,212
+536091,Hrabišín,884
+536105,Horní Kněžeklady,110
+536113,Hynčina,207
+536121,Kosořice,524
+536130,Kostelní Hlavno,526
+536148,Javorník,2689
+536156,Bečice,106
+536164,Krásná Ves,189
+536172,Krnsko,608
+536181,Kropáčova Vrutice,958
+536199,Dobšice,140
+536202,Ledce,416
+536211,Lhotky,161
+536229,Chlumec,112
+536237,Zvíkov,98
+536245,Srnín,379
+536253,Bohdalovice,306
+536261,Loukovec,395
+536270,Luštěnice,2360
+536288,Jedlí,662
+536296,Malšín,184
+536300,Věžovatá Pláně,163
+536326,Mnichovo Hradiště,9289
+536334,Němčice,192
+536342,Krajníčko,101
+536351,Nepřevázka,431
+536369,Hornosín,72
+536377,Nová Telib,301
+536385,Jeseník,10880
+536393,Jestřebí,690
+536407,Obruby,255
+536415,Měkynec,51
+536423,Radějovice,49
+536431,Petkovy,359
+536440,Písková Lhota,1142
+536458,Plazy,516
+536466,Mačkov,304
+536474,Němčice,111
+536482,Zahorčice,52
+536491,Předměřice nad Jizerou,1030
+536504,Vacovice,53
+536512,Truskovice,211
+536521,Jindřichov,1122
+536539,Milejovice,68
+536547,Přechovice,151
+536555,Krty-Hradec,127
+536563,Mnichov,251
+536571,Kamenná,488
+536580,Řepov,804
+536598,Tchořovice,238
+536601,Kocelovice,164
+536610,Semčice,779
+536628,Hlupín,96
+536636,Skalsko,394
+536644,Nebřehovice,176
+536652,Smilovice,830
+536661,Sojovice,613
+536679,Třešovice,67
+536687,Klopina,634
+536695,Úlehle,90
+536709,Strašnov,311
+536717,Strenice,203
+536725,Němětice,125
+536733,Kolšov,731
+536741,Velká Turná,179
+536750,Kváskovice,128
+536768,Sukorady,402
+536776,Slaník,151
+536784,Strunkovice nad Volyňkou,135
+536792,Přední Zborovice,95
+536806,Krašlovice,163
+536814,Kosov,327
+536822,Lom,118
+536831,Libětice,84
+536849,Řepice,455
+536857,Velké Všelisy,409
+536865,Rovná,252
+536873,Zvotoky,58
+536881,Horní Poříčí,309
+536890,Uzeničky,117
+536903,Chobot,41
+536911,Pohorovice,78
+536920,Štěchovice,199
+536938,Všejany,731
+536946,Kalenice,84
+536954,Krejnice,74
+536962,Nišovice,262
+536971,Žďár,1534
+536989,Žerčice,421
+536997,Židněves,443
+537004,Nymburk,16016
+537021,Běrunice,892
+537039,Bobnice,886
+537047,Bříství,407
+537055,Budiměřice,663
+537063,Bratronice,75
+537071,Lipovice,226
+537080,Činěves,521
+537098,Dlouhopolsko,246
+537101,Dobšice,265
+537110,Dvory,602
+537128,Dymokury,922
+537136,Kratušín,44
+537144,Dvory,93
+537152,Hořátev,811
+537161,Hradčany,284
+537179,Hradištko,911
+537187,Drslavice,99
+537195,Zábrdí,68
+537209,Žernovice,346
+537217,Choťánky,493
+537225,Chotěšice,330
+537233,Chrást,527
+537241,Babice,160
+537250,Jíkev,361
+537268,Jizbice,400
+537276,Kamenné Zboží,518
+537284,Lesnice,648
+537292,Kněžice,571
+537306,Kolaje,92
+537314,Kostelní Lhota,982
+537322,Lužice,47
+537331,Kostomlaty nad Labem,1945
+537349,Košík,358
+537357,Kounice,1781
+537365,Olšovice,65
+537373,Kovanice,968
+537381,Mahouš,156
+537390,Krchleby,823
+537403,Křečkov,442
+537411,Křinec,1390
+537420,Chvalovice,172
+537438,Libice nad Cidlinou,1248
+537446,Loučeň,1442
+537454,Lysá nad Labem,10197
+537462,Mcely,427
+537489,Městec Králové,2933
+537497,Milčice,302
+537501,Milovice,14529
+537519,Buk,319
+537527,Bohunice,44
+537535,Újezdec,84
+537543,Pěčnov,174
+537551,Odřepsy,318
+537560,Okřínek,209
+537578,Opočnice,468
+537586,Opolany,941
+537594,Střítež,112
+537608,Ústrašín,260
+537616,Oskořínek,565
+537624,Ostrá,665
+537632,Pátek,791
+537641,Pečky,4960
+537659,Písková Lhota,571
+537667,Písty,448
+537675,Pňov-Předhradí,623
+537683,Poděbrady,15714
+537691,Ondřejov,169
+537705,Poříčany,1596
+537713,Leština,1259
+537721,Přerov nad Labem,1263
+537730,Útěchovičky,67
+537748,Ratenice,708
+537756,Rožďalovice,1741
+537764,Sadská,3367
+537772,Sány,608
+537781,Semice,1536
+537799,Senice,204
+537802,Sloveč,534
+537811,Sokoleč,1133
+537829,Proseč,73
+537837,Stará Lysá,854
+537845,Teplička,111
+537853,Straky,532
+537861,Stratov,763
+537870,Březová,743
+537888,Tatce,687
+537896,Třebestovice,1319
+537900,Úmyslovice,346
+537918,Dalovice,2064
+537926,Jenišov,1166
+537934,Mírová,364
+537942,Vestec,361
+537951,Vlkov pod Oškobrhem,96
+537969,Otovice,1063
+537977,Vrbová Lhota,578
+537985,Všechlapy,857
+537993,Vykáň,443
+538001,Andělská Hora,407
+538019,Černava,321
+538027,Smolné Pece,255
+538035,Žehuň,446
+538043,Babice,1504
+538051,Bašť,3162
+538086,Bořanovice,998
+538094,Brandýs nad Labem-Stará Boleslav,20896
+538108,Brázdim,734
+538116,Děpoltovice,480
+538132,Čelákovice,12817
+538141,Čestlice,804
+538159,Hájek,674
+538167,Dobřejovice,1373
+538183,Kbelany,130
+538191,Dřevčice,772
+538221,Horoušany,2138
+538230,Hovorčovice,2636
+538248,Hrusice,945
+538256,Husinec,1629
+538264,Jenštejn,1567
+538272,Jirny,3317
+538281,Kaliště,398
+538299,Kamenice,5291
+538311,Klecany,4028
+538329,Klíčany,656
+538337,Krásno,739
+538345,Kojetice,1034
+538370,Kostelec u Křížků,792
+538396,Šabina,412
+538418,Křížkový Újezdec,329
+538426,Kunice,1945
+538434,Svatava,1659
+538442,Líbeznice,3339
+538451,Louňovice,1308
+538469,Máslovice,400
+538477,Měšice,2227
+538485,Mirošovice,1537
+538493,Mnichovice,4252
+538507,Mochov,1704
+538515,Mratín,1437
+538523,Mukařov,3088
+538540,Nehvizdy,4480
+538558,Nová Ves,1567
+538566,Nový Vestec,529
+538574,Odolena Voda,6670
+538582,Ondřejov,1939
+538591,Dolní Rychnov,1345
+538604,Panenské Břežany,681
+538612,Petříkov,643
+538621,Podolanka,628
+538639,Polerady,819
+538647,Postřižín,2025
+538655,Předboj,1443
+538663,Tatrovice,165
+538671,Přezletice,2462
+538680,Pyšely,2347
+538698,Radějovice,549
+538701,Radonice,1171
+538710,Řehenice,560
+538728,Říčany,17647
+538744,Březnice,1502
+538752,Senohraby,1406
+538761,Sibřina,1103
+538779,Sluhy,755
+538787,Sluštice,757
+538795,Krásná,657
+538809,Strančice,2979
+538817,Podhradí,221
+538825,Struhařov,1030
+538833,Sulice,2696
+538841,Světice,1494
+538850,Svojetice,1345
+538868,Pomezí nad Ohří,370
+538876,Šestajovice,4287
+538884,Škvorec,2312
+538892,Tehov,1194
+538906,Milíkov,292
+538914,Lázně Toušeň,1537
+538922,Okrouhlá,259
+538957,Úvaly,7683
+538965,Veleň,2074
+538973,Veliká Ves,420
+538981,Velké Popovice,3400
+538990,Větrušice,733
+539015,Vodochody,880
+539023,Třebeň,488
+539031,Všestary,1038
+539040,Vyšehořovice,705
+539058,Zdiby,4226
+539066,Zeleneč,3261
+539074,Vojtanov,271
+539082,Zlonín,1401
+539091,Zvánovice,612
+539104,Bojanovice,490
+539112,Stará Voda,554
+539121,Černolice,596
+539139,Černošice,7931
+539147,Číčovice,342
+539155,Čisovice,1200
+539163,Davle,1931
+539171,Dobrovíz,582
+539180,Dobříč,461
+539198,Dobřichovice,3881
+539201,Dolany nad Vltavou,958
+539210,Dolní Břežany,4877
+539228,Holubice,2235
+539236,Horoměřice,5692
+539244,Hostivice,9481
+539252,Hradištko,2532
+539261,Hvozdnice,596
+539279,Velká Hleďsebe,2546
+539287,Choteč,378
+539295,Chrášťany,1213
+539309,Chýně,5070
+539317,Jeneč,1338
+539325,Jesenice,10864
+539333,Jílové u Prahy,5389
+539341,Jíloviště,740
+539350,Jinočany,2391
+539368,Kamenný Přívoz,1625
+539376,Vlkovice,134
+539384,Kněževes,670
+539392,Kosoř,903
+539406,Lety,1752
+539414,Libčice nad Vltavou,3698
+539422,Libeř,1648
+539431,Zádub-Závišín,509
+539457,Líšnice,829
+539473,Ovesné Kladruby,143
+539481,Valy,501
+539490,Měchenice,893
+539503,Ohrobec,1612
+539511,Okrouhlo,826
+539520,Ořech,1000
+539538,Prameny,105
+539546,Petrov,838
+539554,Odrava,257
+539562,Pohoří,440
+539571,Průhonice,3069
+539597,Psáry,4371
+539619,Tuřany,148
+539627,Roztoky,9483
+539643,Řevnice,3887
+539651,Řitka,1428
+539660,Slapy,990
+539686,Statenice,1677
+539708,Středokluky,1334
+539716,Měcholupy,215
+539732,Štěchovice,2252
+539741,Štěnovický Borek,629
+539759,Třebotov,1554
+539767,Tuchoměřice,1800
+539775,Tursko,1022
+539783,Oplot,351
+539805,Únětice,935
+539813,Velké Přílepy,3738
+539821,Horní Lukavice,512
+539830,Vonoklasy,580
+539848,Vrané nad Vltavou,2780
+539856,Všenory,1815
+539872,Zbuzany,1485
+539881,Zlatníky-Hodkovice,1455
+539902,Zvole,2002
+539911,Příbram,33721
+539929,Týniště,54
+539937,Skašov,226
+539945,Dolce,299
+539953,Bohutín,2100
+539961,Libina,3310
+539970,Borotice,427
+539988,Bratkovice,322
+540005,Lipinka,190
+540013,Březnice,3612
+540021,Buková u Příbramě,456
+540030,Lipová-lázně,2120
+540048,Buš,348
+540056,Střelice,153
+540064,Lisov,139
+540072,Čenkov,392
+540081,Čím,398
+540099,Daleké Dušníky,447
+540102,Nezdřev,107
+540111,Dobříš,9087
+540129,Dolní Hbity,923
+540137,Životice,59
+540145,Drahlín,579
+540153,Drásov,433
+540161,Líšnice,438
+540170,Drevníky,406
+540188,Drhovy,311
+540196,Loštice,3101
+540200,Kozlovice,99
+540218,Dublovice,1086
+540226,Loučná nad Desnou,1489
+540234,Lukavice,886
+540242,Hluboš,709
+540251,Drahkov,133
+540269,Nová Ves,298
+540285,Hřiměždice,410
+540293,Otěšice,152
+540307,Chlumy,104
+540315,Hvožďany,817
+540323,Chotilsko,615
+540331,Malá Morava,517
+540340,Nebílovy,387
+540358,Chraštice,263
+540366,Maletín,452
+540374,Jablonná,420
+540382,Mikulovice,2549
+540391,Jesenice,567
+540404,Jince,2581
+540412,Předenice,267
+540421,Radkovice,110
+540439,Kamýk nad Vltavou,1004
+540447,Klučenice,492
+540463,Bolkov,58
+540471,Mohelnice,10008
+540480,Moravičany,1397
+540498,Kosova Hora,1392
+540501,Nový Malín,3725
+540510,Olšany,1054
+540528,Únětice,160
+540536,Kozárovice,403
+540544,Oskava,1322
+540552,Krásná Hora nad Vltavou,1162
+540561,Letkov,883
+540579,Křepenice,212
+540587,Křešín,147
+540595,Palonín,348
+540609,Pavlov,681
+540617,Líšina,154
+540625,Láz,641
+540633,Kotovice,320
+540641,Mokrouše,350
+540650,Písařov,734
+540668,Honezovice,282
+540676,Srby,171
+540684,Písečná,1051
+540692,Sedliště,138
+540706,Vlčtejn,102
+540714,Malá Hraštice,1193
+540722,Smědčice,317
+540731,Police,232
+540749,Milešov,336
+540757,Milín,2238
+540765,Mníšek pod Brdy,6575
+540773,Postřelmov,3023
+540781,Mokrovraty,818
+540790,Nalžovice,631
+540803,Chlum,49
+540811,Nečín,807
+540820,Nedrahovice,478
+540846,Nechvalice,661
+540854,Rájec,578
+540862,Rapotín,3382
+540871,Rohle,625
+540889,Nová Ves pod Pleší,1584
+540897,Nové Dvory,281
+540901,Nový Knín,2184
+540919,Rovensko,843
+540927,Čilá,19
+540935,Obecnice,1288
+540943,Obory,294
+540951,Obořiště,731
+540960,Ohrazenice,304
+540978,Ruda nad Moravou,2575
+540986,Sobotín,1176
+541001,Hradiště,49
+541010,Ouběnice,254
+541028,Pečice,400
+541036,Stará Červená Voda,614
+541044,Petrovice,1346
+541052,Pičín,672
+541061,Zvíkovec,198
+541079,Staré Město,1730
+541087,Počepice,561
+541095,Bezděkov,164
+541109,Sudkov,1201
+541117,Supíkovice,641
+541125,Svébohov,428
+541133,Prosenická Lhota,548
+541141,Chomle,81
+541150,Kamenný Újezd,983
+541168,Štíty,1943
+541176,Svojkovice,501
+541192,Nevid,190
+541206,Rosovice,913
+541214,Uhelná,487
+541222,Úsov,1174
+541231,Rožmitál pod Třemšínem,4355
+541249,Vápenná,1212
+541257,Rybníky,485
+541265,Velké Losiny,2563
+541273,Sádek,251
+541281,Sedlčany,6908
+541290,Horní Kozolupy,256
+541303,Vidnava,1246
+541311,Smolotely,308
+541320,Solenice,367
+541338,Stará Huť,1673
+541346,Vlčice,463
+541354,Zábřeh,13544
+541362,Zadní Chodov,257
+541371,Suchodol,428
+541389,Svaté Pole,549
+541397,Svatý Jan,660
+541401,Broumov,137
+541419,Štětkovice,359
+541427,Tochovice,678
+541435,Únehle,132
+541443,Obora,174
+541451,Třebsko,285
+541460,Zhoř,188
+541478,Zvole,865
+541486,Prostiboř,248
+541494,Kokašice,273
+541508,Věšín,696
+541516,Višňová,719
+541524,Volenice,378
+541532,Milíře,257
+541541,Voznice,751
+541559,Kočov,236
+541567,Vranovice,335
+541575,Žulová,1184
+541583,Vysoká u Příbramě,360
+541591,Vysoký Chlumec,840
+541605,Brod nad Tichou,261
+541613,Zalužany,332
+541621,Tisová,537
+541630,Vsetín,26094
+541648,Branky,1048
+541656,Rakovník,16121
+541664,Záchlumí,491
+541672,Branov,200
+541681,Ošelín,169
+541699,Čistá,921
+541702,Lom u Tachova,516
+541711,Bystřička,1048
+541729,Hořesedly,430
+541737,Hořovičky,504
+541745,Myslovice,125
+541753,Ježovy,229
+541761,Hřebečníky,251
+541770,Hředle,586
+541788,Poleň,306
+541796,Hejná,157
+541800,Dolní Bečva,1966
+541818,Chrášťany,703
+541826,Kejnice,101
+541834,Jesenice,1671
+541842,Běhařov,204
+541851,Klenová,112
+541869,Javor,84
+541877,Kněževes,1028
+541885,Týnec,370
+541893,Kolešovice,859
+541907,Kounov,586
+541915,Obytce,232
+541923,Břežany,210
+541931,Kvášňovice,139
+541940,Kroučová,286
+541958,Olšany,203
+541966,Krupá,470
+541974,Krušovice,632
+541982,Křivoklát,689
+541991,Lány,2305
+542008,Lašovice,136
+542016,Lišany,697
+542024,Číhaň,224
+542032,Lubná,1148
+542041,Lužná,2014
+542059,Mlýnské Struhadlo,60
+542067,Městečko,451
+542075,Milostín,324
+542083,Hnačov,88
+542091,Horská Kvilda,69
+542105,Mšec,894
+542113,Mšecké Žehrovice,702
+542121,Mutějovice,862
+542130,Nesuchyně,467
+542148,Modrava,110
+542156,Borovy,227
+542164,Nové Strašecí,5785
+542172,Červené Poříčí,240
+542181,Nový Dům,180
+542199,Olešná,642
+542202,Oráčov,388
+542211,Panoší Újezd,289
+542229,Petrovice,282
+542237,Pochvalov,241
+542253,Příčina,212
+542270,Pšovlky,267
+542288,Pustověty,135
+542296,Nezdice,215
+542318,Blazice,218
+542326,Ruda,816
+542334,Rynholec,1118
+542342,Honětice,80
+542351,Řevničov,1512
+542369,Senec,280
+542377,Senomaty,1297
+542385,Skryje,165
+542393,Vrbka,203
+542407,Trnovany,485
+542415,Slabce,748
+542423,Černouček,334
+542431,Srbeč,327
+542440,Oleško,109
+542458,Svojetín,373
+542466,Sýkořice,605
+542474,Šanov,583
+542482,Záluží,225
+542491,Malíč,196
+542504,Třeboc,156
+542512,Třtice,521
+542521,Michalovice,172
+542539,Píšťany,217
+542547,Blšany u Loun,418
+542555,Opočno,119
+542563,Velká Buková,285
+542571,Cítoliby,1112
+542580,Obora,450
+542598,Všetaty,316
+542601,Zavidov,357
+542610,Zbečno,627
+542628,Černčice,1391
+542636,Nová Ves,123
+542644,Francova Lhota,1492
+542679,Halenkov,2391
+542687,Horní Bečva,2502
+542725,Horní Lideč,1335
+542750,Hošťálková,2328
+542768,Hovězí,2399
+542784,Huslenky,2214
+542814,Hutisko-Solanec,2024
+542831,Choryně,767
+542865,Jablůnka,2111
+542903,Jarcová,868
+542911,Karolinka,2424
+542946,Kateřinice,1110
+542989,Kelč,2716
+542997,Kladeruby,484
+543012,Žerotín,238
+543021,Kunovice,655
+543098,Lačnov,852
+543128,Staňkovice,1139
+543543,Hruška,265
+544248,Pavlíkov,1081
+544256,České Budějovice,99990
+544264,Leskovec,690
+544272,Borek,1613
+544281,Borovany,4249
+544299,Boršov nad Vltavou,2142
+544302,Lešná,2131
+544329,Čejkovice,404
+544337,Hamr na Jezeře,484
+544345,Proseč pod Ještědem,452
+544353,Heřmanice,288
+544361,Dívčice,630
+544370,Lidečko,1852
+544388,Dolní Bukovsko,1730
+544396,Liptál,1583
+544400,Doudleby,468
+544418,Loučka,793
+544426,Dříteň,1737
+544434,Lužná,626
+544442,Dubné,1768
+544451,Dynín,380
+544469,Malá Bystřice,321
+544477,Stráž nad Nisou,2538
+544485,Hluboká nad Vltavou,5810
+544493,Homole,1728
+544507,Mikulůvka,837
+544515,Horní Stropnice,1525
+544523,Hosín,985
+544531,Čtveřín,623
+544540,Hranice,220
+544558,Hrdějovice,1544
+544566,Nový Hrozenkov,2546
+544574,Oznice,521
+544582,Radimovice,371
+544591,Chrášťany,723
+544604,Žďárek,174
+544612,Jankov,403
+544621,Police,614
+544639,Jílovice,1128
+544647,Bynovec,346
+544655,Pozděchov,601
+544663,Kamenný Újezd,2734
+544671,Prlov,506
+544680,Janov,345
+544698,Prostřední Bečva,1849
+544701,Labská Stráň,230
+544710,Vincencov,123
+544728,Pržno,623
+544736,Ledenice,2577
+544744,Libín,431
+544752,Příštpo,258
+544761,Lipí,683
+544779,Lišov,4748
+544787,Ratiboř,1861
+544795,Litvínovice,2849
+544809,Ločenice,795
+544817,Mladošovice,429
+544825,Nedabyle,381
+544833,Bačkovice,89
+544841,Rožnov pod Radhoštěm,16640
+544850,Růžďka,910
+544868,Nové Hrady,2518
+544876,Lhotice,157
+544884,Olešnice,913
+544892,Olešník,847
+544906,Seninka,295
+544914,Střelná,558
+544922,Střítež nad Bečvou,919
+544931,Študlov,484
+544949,Valašská Bystřice,2265
+544957,Lovčovice,64
+544965,Radošovice,206
+544973,Roudné,1542
+544981,Rudolfov,2619
+544990,Valašská Polanka,1508
+545007,Římov,1039
+545015,Sedlec,547
+545023,Slavče,752
+545031,Menhartice,136
+545040,Radotice,111
+545058,Valašské Meziříčí,23205
+545066,Srubec,3045
+545074,Staré Hodějovice,1365
+545082,Strážkovice,538
+545091,Střížov,220
+545104,Svatý Jan nad Malší,650
+545112,Valašské Příkazy,325
+545121,Ševětín,1395
+545139,Štěpánovice,1010
+545147,Velká Lhota,543
+545155,Temelín,915
+545163,Velké Karlovice,2439
+545171,Trhové Sviny,5359
+545180,Slavíkovice,188
+545198,Vidče,1795
+545201,Týn nad Vltavou,7884
+545210,Vigantice,1105
+545228,Včelná,2328
+545236,Zašová,3144
+545244,Zděchov,568
+545252,Zubří,5693
+545261,Vrábče,878
+545279,Domašov nad Bystřicí,491
+545287,Všemyslice,1210
+545295,Skalička,171
+545309,Kožichovice,475
+545317,Záboří,375
+545325,Velký Karlov,416
+545341,Zliv,3494
+545368,Žabovřesky,447
+545376,Žár,353
+545384,Žimutice,629
+545392,Český Krumlov,13276
+545406,Benešov nad Černou,1444
+545414,Besednice,842
+545422,Boletice,0
+545431,Brloh,1078
+545449,Bujanov,647
+545457,Černá v Pošumaví,884
+545465,Dolní Dvořiště,1445
+545473,Dolní Třebonín,1369
+545481,Frymburk,1408
+545490,Holubov,1113
+545503,Horní Dvořiště,460
+545511,Horní Planá,2000
+545520,Hořice na Šumavě,922
+545538,Starý Šachov,232
+545546,Chvalšiny,1250
+545554,Kájov,2007
+545562,Kaplice,7868
+545571,Křemže,3058
+545597,Lipno nad Vltavou,720
+545601,Loučovice,1569
+545619,Malonty,1501
+545627,Mirkovice,535
+545643,Netřebice,467
+545660,Omlenice,596
+545678,Markvartice,751
+545694,Pohorská Ves,235
+545708,Lobendava,268
+545716,Přední Výtoň,209
+545724,Přídolí,714
+545732,Přísečná,214
+545767,Rožmberk nad Vltavou,390
+545775,Rožmitál na Šumavě,435
+545783,Dobrná,449
+545791,Merboltice,203
+545805,Soběnov,382
+545813,Světlík,246
+545821,Velešín,3979
+545830,Větřní,3894
+545848,Vyšší Brod,2731
+545856,Dolní Habartice,617
+545864,Zlatá Koruna,800
+545872,Zubčice,434
+545881,Jindřichův Hradec,21080
+545899,Františkov nad Ploučnicí,408
+545902,Borová Lada,283
+545929,Horní Habartice,455
+545937,Lažany,246
+545953,Paceřice,386
+545996,Černousy,331
+546011,Jimlín,894
+546020,Budeč,226
+546038,Budíškovice,740
+546054,Cizkrajov,537
+546062,Pesvice,201
+546071,Račetice,458
+546089,České Velenice,3819
+546097,Český Rudolec,891
+546101,Číměř,688
+546127,Dačice,7245
+546143,Dešná,600
+546151,Deštná,771
+546160,Nezabylice,288
+546178,Úherce,102
+546186,Ryjice,199
+546194,Bačkov,113
+546216,Jitkov,247
+546232,Kozly,152
+546259,Kvítkov,242
+546267,Tuhaň,265
+546275,Slunečná,154
+546283,Svojkov,296
+546291,Hatín,250
+546305,Heřmaneč,90
+546330,Kunratice,271
+546348,Srbská Kamenice,280
+546364,Horní Pěna,603
+546372,Buková,254
+546381,Horní Radouň,264
+546399,Míšov,115
+546402,Hospříz,449
+546411,Úherce,438
+546429,Chraberce,123
+546437,Volevčice,133
+546445,Hříšice,332
+546453,Kámen,257
+546461,Chlum u Třeboně,1863
+546470,Litíč,199
+546488,Sirá,158
+546496,Ludvíkovice,957
+546500,Jarošov nad Nežárkou,1100
+546518,Loučná pod Klínovcem,206
+546526,Těškov,325
+546534,Týček,252
+546542,Kardašova Řečice,2253
+546551,Újezd u Svatého Kříže,237
+546577,Pulečný,503
+546585,Jiřetín pod Bukovou,454
+546593,Nová Ves,972
+546607,Dětřichov,755
+546615,Kunžak,1477
+546623,Lásenice,573
+546631,Bílý Potok,719
+546658,Janův Důl,175
+546666,Lodhéřov,714
+546674,Lomnice nad Lužnicí,1805
+546691,Lkáň,195
+546712,Majdalena,503
+546721,Sedlec,211
+546755,Brzánky,91
+546763,Horní Řepčice,102
+546771,Kamýk,215
+546780,Býčkovice,286
+546798,Nová Bystřice,3277
+546801,Nová Včelnice,2220
+546810,Chudoslavice,179
+546828,Staňkovice,36
+546844,Novosedly nad Nežárkou,695
+546852,Černěves,245
+546861,Dobroměřice,1425
+546879,Líšťany,482
+546887,Vršovice,247
+546895,Brodec,86
+546909,Lukov,135
+546917,Písečné,507
+546925,Stebno,487
+546933,Okřešice,194
+546941,Dobšice,2317
+546950,Nová Pláň,67
+546968,Pluhův Žďár,601
+546976,Hraničné Petrovice,143
+546984,Bílov,613
+546992,Popelín,483
+547000,Životice u Nového Jičína,679
+547018,Střeň,617
+547026,Bystrovany,1007
+547069,Rapšach,617
+547077,Samotišky,1356
+547085,Rodvínov,640
+547093,Mutkov,47
+547123,Komárov,223
+547131,Svatoňovice,263
+547166,Slavonice,2310
+547182,Kozmice,1937
+547191,Jezdkovice,245
+547204,Staré Hobzí,540
+547212,Staré Město pod Landštejnem,478
+547221,Stráž nad Nežárkou,891
+547239,Strmilov,1433
+547247,Stříbřec,436
+547255,Švábov,90
+547263,Studená,2213
+547280,Suchdol nad Lužnicí,3649
+547336,Třeboň,8417
+547433,Vlkoš,689
+547441,Volfířov,760
+547450,Výkleky,293
+547468,Zahrádky,257
+547476,Paseky nad Jizerou,251
+547484,Ktová,246
+547492,Pelhřimov,16505
+547514,Zábeštní Lhota,182
+547531,Hořenice,151
+547549,Bohdalín,191
+547565,Vestec,192
+547581,Božejov,628
+547603,Bratřice,165
+547638,Budíkov,337
+547646,Velké Poříčí,2402
+547654,Šestajovice,169
+547662,Cetoraz,310
+547689,Čáslavsko,106
+547701,Libchyně,71
+547719,Častrov,634
+547727,Sendraž,114
+547735,Čejov,636
+547743,Vernéřovice,329
+547751,Bukovice,409
+547760,Černovice,1774
+547778,Červená Řečice,1037
+547786,Adršpach,502
+547794,Hodonín,84
+547808,Rozhovice,331
+547816,Jeníkov,457
+547824,Křižanovice,125
+547832,Licibořice,269
+547841,Vyžice,243
+547859,Zájezdec,119
+547867,Bor u Skutče,135
+547875,Lipovec,241
+547883,Hojanovice,105
+547891,Stolany,403
+547905,Rybník,878
+547913,Horní Cerekev,1912
+547921,Trpík,86
+547930,Horní Ves,346
+547948,Hořepník,632
+547956,Hořice,205
+547964,Sobkovice,264
+547972,Hrádek,101
+547981,Albrechtice,439
+547999,Humpolec,11821
+548006,Bošín,103
+548014,Dlouhá Třebová,1327
+548022,Vračovice-Orlov,174
+548031,Dlouhoňovice,833
+548049,Helvíkovice,585
+548057,Vrchovnice,88
+548065,Obědovice,340
+548073,Ježov,69
+548081,Jiřice,953
+548090,Kaliště,394
+548103,Kámen,280
+548111,Kamenice nad Lipou,3729
+548120,Kejžlice,477
+548146,Koberovice,174
+548154,Světí,351
+548162,Komorovice,216
+548171,Košetice,765
+548189,Kouty,196
+548197,Nejepín,96
+548201,Křeč,239
+548219,Křelovice,332
+548227,Křešín,184
+548235,Leskovice,117
+548243,Horní Paseka,69
+548251,Podmoky,147
+548260,Bartoušov,198
+548278,Břevnice,162
+548286,Knyk,441
+548308,Kyjov,161
+548316,Michalovice,221
+548324,Skorkov,100
+548332,Lukavec,991
+548341,Slavníč,65
+548359,Ostrov,163
+548367,Mezilesí,105
+548375,Čečkovice,93
+548383,Mladé Bříště,300
+548391,Mnich,420
+548405,Moraveč,205
+548413,Jilem,163
+548421,Sedletín,307
+548430,Bezděkov,236
+548448,Dolní Sokolovec,81
+548456,Nová Cerekev,1185
+548464,Nový Rychnov,1003
+548472,Obrataň,802
+548481,Lány,59
+548499,Sloupno,46
+548502,Onšov,231
+548511,Pacov,4810
+548529,Kochánov,184
+548537,Úhořilka,53
+548545,Píšť,79
+548553,Slavětín,137
+548561,Počátky,2541
+548570,Kunemil,113
+548588,Okrouhlička,289
+548596,Heřmanice,56
+548600,Pošná,275
+548618,Kraborovice,118
+548626,Zvěstovice,94
+548634,Podmoklany,132
+548642,Hřibiny-Ledská,396
+548651,Libel,178
+548669,Rohenice,311
+548677,Vysoký Újezd,109
+548685,Krchleby,108
+548693,Svídnice,173
+548707,Vrbice,154
+548715,Řečice,162
+548723,Polom,158
+548731,Salačova Lhota,131
+548740,Samšín,157
+548758,Proruby,59
+548766,Sedlice,145
+548774,Senožaty,860
+548782,Jahodov,104
+548791,Chlístov,80
+548804,Lampertice,367
+548812,Stanovice,60
+548821,Borovnička,225
+548839,Zábřezí-Řečice,148
+548847,Zdobín,147
+548855,Bříšťany,258
+548863,Milovice u Hořic,322
+548871,Petrovičky,50
+548880,Sukorady,226
+548898,Rokytňany,158
+548901,Bílsko u Hořic,122
+548910,Ohaveč,138
+548928,Kostelec,38
+548936,Těmice,425
+548944,Kovač,147
+548952,Budčeves,163
+548961,Sedliště,94
+548979,Borek,99
+548987,Útěchovice,62
+548995,Červená Třemešná,183
+549002,Včelnička,269
+549011,Velká Chyška,270
+549029,Vřesník,103
+549037,Choteč,218
+549045,Velký Rybník,207
+549053,Veselá,225
+549061,Věžná,143
+549070,Březina,137
+549088,Dolní Lochov,54
+549096,Staré Místo,314
+549100,Brada-Rybníček,191
+549118,Dílce,64
+549126,Vojslavice,110
+549134,Vyklantice,152
+549142,Vyskytná,738
+549151,Jinolice,195
+549169,Kbelnice,242
+549177,Zachotín,236
+549185,Ohařice,82
+549193,Zámostí-Blata,127
+549207,Nevratice,200
+549215,Želiv,1188
+549223,Chyjice,186
+549231,Žirovnice,3259
+549240,Písek,31966
+549258,Albrechtice nad Vltavou,1054
+549266,Bernartice,1423
+549274,Rašín,108
+549282,Butoves,296
+549291,Božetice,353
+549304,Branice,309
+549312,Kacákova Lhota,178
+549321,Cerhonice,147
+549339,Čimelice,1033
+549347,Čížová,1379
+549355,Cholenice,217
+549363,Dobev,1161
+549371,Dražíč,287
+549380,Drhovle,683
+549398,Heřmaň,331
+549401,Pozlovice,1396
+549410,Hrazany,288
+549428,Hrejkovice,510
+549436,Komárov,314
+549444,Oldřichovice,390
+549452,Chyšky,1069
+549461,Pohořelice,924
+549479,Jetětice,307
+549487,Kestřany,729
+549495,Kluky,620
+549509,Kostelec nad Vltavou,399
+549517,Kovářov,1495
+549525,Králova Lhota,202
+549533,Poteč,778
+549541,Kučeř,182
+549550,Lhotsko,323
+549568,Lety,289
+549576,Milevsko,8109
+549584,Mirotice,1241
+549592,Mirovice,1656
+549606,Mišovice,266
+549614,Myslín,101
+549622,Lípa,869
+549631,Nadějkov,742
+549649,Tečovice,1506
+549657,Nevězice,135
+549665,Raškovice,2093
+549673,Krásná,718
+549681,Orlík nad Vltavou,312
+549690,Bořenovice,204
+549703,Oslov,342
+549711,Ostrovec,381
+549720,Přílepy,1004
+549738,Ponětovice,462
+549746,Předklášteří,1492
+549754,Podolí I,368
+549771,Protivín,4844
+549789,Říčky,440
+549797,Přeštěnice,273
+549801,Putim,561
+549827,Ražice,413
+549835,Milasín,50
+549843,Sepekov,1369
+549851,Skály,321
+549860,Slabčice,371
+549878,Smetanova Lhota,276
+549886,Střítež,107
+549894,Skryje,74
+549908,Újezd u Tišnova,152
+549916,Pikárec,334
+549924,Radkov,172
+549932,Tálín,172
+549941,Rosička,46
+549959,Ubušínek,86
+549967,Hačky,112
+549975,Veselíčko,224
+549983,Polomí,144
+549991,Vráž,324
+550001,Vrcovice,200
+550019,Vracovice,188
+550027,Záhoří,822
+550035,Zbelítov,328
+550043,Zběšičky,166
+550051,Plenkovice,398
+550060,Zhoř,321
+550078,Přeskače,102
+550086,Křídlůvky,254
+550094,Prachatice,11390
+550108,Kozlany,408
+550116,Bohumilice,324
+550124,Bošice,380
+550132,Olšany,655
+550141,Medlovice,433
+550159,Bušanovice,280
+550167,Čkyně,1593
+550175,Podomí,466
+550183,Dub,436
+550191,Uhřice,271
+550205,Horní Vltavice,365
+550213,Heršpice,931
+550221,Hracholusky,490
+550230,Husinec,1440
+550248,Chlumany,379
+550256,Kašnice,224
+550264,Chroboly,605
+550272,Cvrčovice,689
+550281,Hybrálec,485
+550299,Smrčná,481
+550302,Kuroslepy,166
+550311,Třesov,104
+550329,Ktiš,497
+550337,Kvilda,132
+550345,Lažiště,322
+550353,Lenora,668
+550361,Lhenice,2144
+550370,Pokojovice,114
+550388,Martínkov,245
+550396,Němčice,181
+550400,Bohušice,129
+550418,Malovice,714
+550426,Mičovice,361
+550434,Nebahovy,638
+550442,Netolice,2507
+550451,Nová Pec,454
+550469,Pálovice,180
+550477,Chotěbudice,105
+550485,Radhostice,152
+550493,Radkovice u Budče,152
+550507,Litohoř,549
+550515,Stachy,1145
+550523,Stožec,224
+550531,Strážný,408
+550540,Strunkovice nad Blanicí,1334
+550558,Svatá Maří,629
+550566,Lukov,398
+550574,Šumavské Hoštice,422
+550582,Těšovice,326
+550591,Jiratice,83
+550604,Tvrzice,131
+550612,Horní Smrčné,54
+550621,Vacov,1498
+550639,Hroznatín,111
+550647,Vimperk,7498
+550655,Vitějovice,529
+550663,Vlachovo Březí,1778
+550671,Volary,3796
+550680,Záblatí,326
+550698,Zálezly,351
+550701,Zbytiny,365
+550710,Krahulov,293
+550728,Zdíkov,1750
+550736,Hostětín,217
+550744,Kunovice,5738
+550752,Staré Město,6706
+550761,Želnava,134
+550779,Naloučany,162
+550787,Strakonice,22809
+550795,Podbřežice,296
+550809,Bavorov,1720
+550817,Bělčice,1043
+550825,Holubice,1867
+550833,Bílsko,214
+550841,Jiřice u Moravských Budějovic,57
+550850,Blatná,6813
+550906,Cehnice,519
+550922,Čejetice,954
+550949,Čepřovice,217
+550957,Čestice,908
+550965,Číčenice,482
+550981,Doubravice,253
+551015,Drahonice,418
+551023,Drážov,230
+551040,Dřešín,330
+551104,Hoslovice,176
+551121,Hoštice,145
+551139,Chelčice,418
+551155,Chrášťovice,279
+551163,Jinín,221
+551180,Kadov,380
+551201,Katovice,1346
+551261,Kraselov,242
+551333,Libějovice,490
+551341,Litochovice,292
+551350,Lnáře,748
+551384,Malenice,744
+551392,Mečichov,285
+551414,Miloňovice,262
+551457,Studeněves,534
+551465,Košice,60
+551473,Myštice,270
+551481,Kněžičky,190
+551490,Branišov,286
+551503,Čížkrajice,294
+551520,Nihošovice,313
+551538,Střítež,442
+551546,Dubovice,80
+551554,Novosedly,345
+551562,Osek,668
+551571,Paračov,107
+551589,Horní Rápotice,175
+551597,Hajany,179
+551601,Turovec,286
+551619,Pracejovice,326
+551627,Předmíř,290
+551635,Předslavice,245
+551643,Přešťovice,490
+551651,Hory,465
+551660,Radomyšl,1401
+551678,Radošovice,641
+551686,Podmokly,153
+551694,Velká Štáhle,323
+551708,Dlouhá Stráň,104
+551716,Sedlice,1289
+551724,Mezina,393
+551732,Moravskoslezský Kočov,605
+551741,Skočice,247
+551759,Sousedovice,352
+551767,Staré Město,922
+551775,Strašice,179
+551783,Valšov,260
+551791,Střelské Hoštice,918
+551805,Horní Životice,339
+551813,Staré Heřminovy,214
+551821,Tvrdkov,245
+551830,Škvořetice,321
+551848,Petrovice,144
+551856,Štěkeň,900
+551864,Dívčí Hrad,322
+551872,Hlinka,212
+551881,Slezské Pavlovice,191
+551899,Třebohostice,314
+551902,Malá Štáhle,117
+551911,Stará Ves,468
+551929,Andělská Hora,366
+551937,Uzenice,103
+551945,Rudná pod Pradědem,378
+551953,Vodňany,7491
+551961,Volenice,586
+551970,Volyně,3110
+551988,Záboří,343
+551996,Ludvíkov,297
+552003,Čaková,358
+552011,Štarnov,885
+552020,Hlušovice,1106
+552038,Loučka,222
+552046,Tábor,35229
+552054,Bechyně,4933
+552062,Bílsko,237
+552071,Dubčany,280
+552089,Tovéř,662
+552097,Borkovice,255
+552101,Borotín,725
+552119,Věrovany,1407
+552127,Bradáčov,45
+552135,Březnice,258
+552143,Budislav,371
+552151,Skrbeň,1173
+552160,Pňovice,1018
+552178,Haňovice,502
+552186,Červenka,1471
+552194,Slavětín,207
+552208,Dírná,433
+552216,Luběnice,519
+552224,Dobronice u Bechyně,117
+552232,Loučany,624
+552241,Dolní Hořice,862
+552259,Olbramice,222
+552267,Senička,358
+552275,Dráchov,225
+552283,Dražice,851
+552291,Dražičky,174
+552305,Lipina,175
+552313,Domašov u Šternberka,356
+552321,Hlavatce,430
+552330,Hlásnice,261
+552348,Mladějovice,739
+552356,Babice,466
+552364,Ústín,480
+552372,Medlov,1737
+552381,Nová Hradečná,760
+552399,Želechovice,259
+552402,Bukovany,706
+552411,Přáslavice,1479
+552429,Svésedlice,301
+552437,Krčmaň,491
+552445,Daskabát,631
+552453,Chotěmice,123
+552461,Chotoviny,1923
+552470,Choustník,487
+552488,Vojkovice,807
+552496,Chýnov,2595
+552500,Pazderna,412
+552518,Nošovice,1039
+552526,Nižní Lhoty,297
+552534,Jistebnice,2151
+552542,Dobratice,1409
+552551,Staré Město,1552
+552569,Staříč,2267
+552577,Pstruží,1083
+552585,Košice,784
+552593,Malenovice,803
+552607,Dolní Tošanovice,436
+552615,Vělopolí,308
+552623,Třanovice,1121
+552631,Horní Tošanovice,712
+552640,Řeka,579
+552658,Smilovice,888
+552666,Malšice,1935
+552674,Střítež,1093
+552682,Vyšní Lhoty,919
+552691,Žabeň,996
+552704,Mladá Vožice,2733
+552712,Mlýny,121
+552721,Myslkovice,448
+552739,Horní Suchá,4458
+552747,Nemyšl,326
+552755,Věžky,211
+552763,Nová Ves u Chýnova,325
+552771,Čechy,341
+552780,Křtomil,417
+552798,Oldřichov,245
+552801,Opařany,1444
+552810,Nahošovice,166
+552828,Planá nad Lužnicí,4711
+552836,Turovice,248
+552844,Olšovec,532
+552852,Pohnání,80
+552861,Pojbuky,107
+552879,Uhřičice,549
+552887,Stříbrnice,239
+552895,Přehořov,344
+552909,Měrovice nad Hanou,722
+552917,Radenín,506
+552925,Radětice,260
+552933,Radimovice u Želče,445
+552941,Radkov,169
+552950,Šišma,216
+552968,Horní Těšice,151
+552976,Rataje,220
+552984,Dolní Těšice,65
+552992,Ratibořské Hory,819
+553000,Oplocany,377
+553018,Roudná,572
+553026,Valašská Senice,427
+553034,Řepeč,290
+553042,Mladecko,153
+553051,Dolní Životice,1065
+553069,Sezimovo Ústí,7223
+553077,Skalice,538
+553085,Skopytce,170
+553093,Hlavnice,691
+553107,Bratříkovice,156
+553115,Lhotka u Litultovic,221
+553123,Smilovy Hory,364
+553131,Soběslav,7151
+553140,Stádlec,594
+553158,Neplachovice,946
+553166,Sudoměřice u Bechyně,785
+553174,Sudoměřice u Tábora,330
+553182,Sviny,341
+553191,Vikantice,74
+553204,Šebířov,365
+553212,Janoušov,53
+553221,Hrabová,722
+553239,Tučapy,823
+553247,Kopřivná,294
+553255,Val,253
+553263,Vesce,309
+553271,Veselí nad Lužnicí,6612
+553280,Vilice,153
+553298,Vlastiboř,338
+553301,Hradec-Nová Ves,396
+553310,Vlkov,180
+553328,Vodice,155
+553336,Třeština,408
+553344,Jakubovice,211
+553352,Postřelmůvek,302
+553361,Zálší,246
+553379,Dolní Studénky,1444
+553387,Hraběšice,209
+553395,Rejchartice,180
+553409,Zvěrotice,401
+553417,Želeč,1049
+553425,Domažlice,11507
+553433,Babylon,394
+553441,Bělá nad Radbuzou,1811
+553450,Blížejov,1618
+553468,Velká Kraš,744
+553476,Nemile,694
+553484,Skorošice,685
+553492,Závada,625
+553506,Bukovec,130
+553514,Čermná,262
+553522,Tužice,86
+553531,Černíkov,374
+553549,Česká Kubice,1052
+553557,Díly,389
+553565,Polánka,48
+553573,Drahotín,224
+553581,Draženov,479
+553590,Nezbavětice,264
+553603,Studená,37
+553611,Litohlavy,581
+553620,Hlohová,296
+553638,Tachov,226
+553646,Dolánky nad Ohří,284
+553654,Holýšov,5822
+553662,Horní Kamenice,257
+553671,Horšovský Týn,5185
+553689,Hostouň,1245
+553697,Trmice,3582
+553701,Bačalky,167
+553719,Srnojedy,797
+553727,Chocomyšl,115
+553735,Chodov,789
+553743,Chodská Lhota,402
+553751,Chrastavice,371
+553760,Běstovice,451
+553778,Kaničky,31
+553786,Kdyně,5274
+553794,Klenčí pod Čerchovem,1501
+553816,Koloveč,1040
+553824,Kout na Šumavě,1106
+553832,Křenovy,151
+553841,Kvíčovice,455
+553859,Libkov,131
+553867,Loučim,120
+553875,Louka,58
+553883,Ústup,37
+553891,Luženičky,431
+553905,Mrlínek,274
+553913,Meclov,1250
+553921,Mezholezy,123
+553930,Mezholezy,121
+553948,Milavče,601
+553956,Mířkov,329
+553964,Častohostice,198
+553972,Rybníček,262
+553981,Mrákov,1169
+553999,Mutěnín,275
+554006,Nemanice,327
+554014,Návsí,3964
+554022,Neuměř,158
+554031,Nevolice,199
+554049,Olbramice,742
+554057,Nový Kramolín,233
+554065,Jakubčovice nad Odrou,632
+554073,Osvračín,692
+554081,Pasečnice,198
+554090,Pec,222
+554103,Řídeč,191
+554111,Poběžovice,1611
+554120,Pocinovice,601
+554138,Postřekov,1107
+554146,Vernířovice,200
+554154,Puclice,370
+554162,Crhov,171
+554171,Šenov u Nového Jičína,2151
+554189,Rybník,156
+554197,Branka u Opavy,1094
+554201,Semněvice,236
+554251,Spáňov,221
+554260,Srbice,399
+554278,Srby,509
+554294,Staňkov,3482
+554316,Stráž,227
+554341,Tlumačov,414
+554359,Trhanov,521
+554383,Újezd,447
+554391,Únějovice,114
+554405,Úsilov,138
+554413,Velký Malahov,236
+554421,Vidice,188
+554448,Všepadly,51
+554456,Všeruby,850
+554464,Zahořany,1067
+554472,Ždánov,152
+554481,Cheb,34937
+554499,Aš,13489
+554502,Dolní Žandov,1224
+554511,Drmoul,1049
+554529,Františkovy Lázně,5890
+554545,Hazlov,1590
+554553,Hranice,2208
+554596,Křižovatka,265
+554600,Lázně Kynžvart,1476
+554618,Libá,832
+554626,Lipová,785
+554634,Luby,2295
+554642,Mariánské Lázně,14974
+554651,Milhostov,328
+554677,Mnichov,395
+554693,Nebanice,331
+554707,Nový Kostel,566
+554740,Plesná,1951
+554782,Praha,1128422
+554791,Plzeň,195467
+554804,Ústí nad Labem,93576
+554812,Skalná,2064
+554821,Ostrava,295080
+554847,Mrákotín,346
+554855,Trstěnice,431
+554863,Dolní Brusnice,377
+554871,Střítež,565
+554880,Tři Sekery,1130
+554898,Rostěnice-Zvonovice,628
+554901,Křelov-Břuchotín,2041
+554910,Vražné,856
+554928,Vendryně,4607
+554936,Bítov,500
+554944,Mrsklesy,707
+554952,Otradov,286
+554961,Karlovy Vary,53211
+554979,Abertamy,932
+554995,Bečov nad Teplou,940
+555029,Bochov,1940
+555045,Božičany,602
+555088,Havířov,71617
+555134,Pardubice,95506
+555169,Horní Blatná,426
+555177,Hradiště,0
+555185,Hroznětín,2267
+555193,Těchlovice,502
+555207,Chyše,611
+555215,Jáchymov,2509
+555223,Velké Chvojno,895
+555231,Suchohrdly,1438
+555240,Semanín,643
+555258,Kolová,958
+555266,Nová Ves u Světlé,552
+555274,Nové Sedlice,511
+555282,Kurdějov,473
+555291,Chotěbuz,1455
+555304,Krásné Údolí,405
+555312,Kujavy,582
+555347,Kyselka,879
+555363,Merklín,944
+555380,Nejdek,8018
+555398,Nová Role,4446
+555428,Ostrov,16520
+555444,Otročín,445
+555452,Pernink,653
+555479,Potůčky,432
+555525,Pšov,632
+555533,Sadov,1352
+555550,Stanovice,680
+555584,Stráž nad Ohří,583
+555592,Stružná,647
+555614,Šemnice,692
+555622,Štědrá,546
+555631,Teplá,2991
+555657,Toužim,3555
+555681,Útvina,585
+555690,Valeč,340
+555703,Velichov,524
+555711,Verušičky,497
+555738,Vojkovice,648
+555762,Žlutice,2258
+555771,Klatovy,23350
+555797,Běšiny,841
+555801,Bezděkov,983
+555835,Bolešiny,802
+555894,Budětice,296
+555941,Čachrov,527
+556041,Dešenice,739
+556068,Dlažov,498
+556076,Dlouhá Ves,888
+556084,Prášily,158
+556106,Dolany,999
+556181,Hartmanice,949
+556203,Hlavňovice,510
+556254,Horažďovice,5182
+556301,Hrádek,1376
+556319,Hradešice,435
+556335,Chanovice,806
+556343,Chlistov,137
+556378,Chudenice,767
+556386,Chudenín,690
+556394,Janovice nad Úhlavou,2519
+556432,Kašperské Hory,1421
+556467,Kolinec,1468
+556505,Křenice,220
+556629,Malý Bor,498
+556637,Měčín,1144
+556718,Mochtín,1171
+556726,Mokrosuky,145
+556734,Myslív,445
+556751,Nalžovské Hory,1172
+556815,Nezdice na Šumavě,350
+556831,Nýrsko,5131
+556858,Bravantice,1046
+556866,Lhota u Vsetína,789
+556874,Petrůvka,334
+556882,Rabštejnská Lhota,909
+556912,Pačejov,705
+556921,Petrovice u Sušice,660
+556947,Pila,588
+556955,Plánice,1667
+556963,Spešov,672
+556971,Ropice,1781
+556980,Rokytnice,594
+556998,Jezernice,677
+557005,Předslav,834
+557013,Rabí,506
+557021,Rejštejn,253
+557030,Skorkov,731
+557048,Mouřínov,500
+557081,Sytno,292
+557099,Soběšice,389
+557102,Bohuslavice nad Vláří,356
+557111,Srní,287
+557129,Strašín,330
+557137,Strážov,1412
+557145,Lukoveček,446
+557153,Sušice,10988
+557161,Svéradice,306
+557170,Ostrata,421
+557188,Šelešovice,349
+557196,Pavlovice u Kojetína,286
+557200,Švihov,1690
+557218,Kobylá nad Vidnavkou,388
+557226,Písečná,1087
+557366,Velhartice,866
+557374,Velké Hydčice,219
+557382,Velký Bor,574
+557455,Vrhaveč,942
+557463,Zavlekov,437
+557528,Železná Ruda,1718
+557536,Žihobce,576
+557544,Žichovice,622
+557587,Blovice,4248
+557641,Čižice,569
+557650,Čížkov,687
+557668,Dnešice,927
+557676,Dobřany,6616
+557684,Dolní Lukavice,1116
+557722,Horšice,429
+557731,Hradec,630
+557749,Hradiště,220
+557773,Chlum,242
+557781,Chlumčany,2472
+557803,Chocenice,638
+557838,Chotěšov,3095
+557846,Chválenice,789
+557862,Kasejovice,1453
+557871,Kbel,285
+557897,Klášter,220
+557943,Kramolín,110
+557951,Letiny,696
+558001,Losiná,1434
+558010,Louňová,116
+558028,Lužany,718
+558044,Merklín,1206
+558052,Mileč,369
+558061,Mladý Smolivec,688
+558079,Mohelnice,73
+558095,Nekvasovy,198
+558109,Nepomuk,3618
+558117,Netunice,215
+558125,Neurazy,727
+558141,Nezvěstice,1481
+558176,Nové Mitrovice,369
+558184,Oselce,361
+558231,Prádlo,232
+558249,Přeštice,6951
+558257,Příchovice,1243
+558265,Ptenín,215
+558290,Roupov,277
+558303,Řenče,939
+558311,Seč,331
+558346,Soběkury,627
+558362,Spálené Poříčí,3065
+558371,Starý Plzenec,5480
+558389,Stod,3733
+558401,Střížovice,383
+558419,Držovice,1694
+558427,Šťáhlavy,2938
+558435,Štěnovice,2379
+558443,Ladná,1303
+558460,Tymákov,1079
+558486,Útušice,738
+558494,Ves Touškov,355
+558559,Vrčeň,392
+558567,Vstiš,580
+558583,Zdemyslice,672
+558591,Zemětice,344
+558605,Ždírec,498
+558630,Žinkovy,863
+558656,Bezvěrov,679
+558672,Blatnice,925
+558699,Bučí,180
+558711,Čeminy,376
+558745,Česká Bříza,582
+558770,Dobříč,422
+558788,Dolany,290
+558796,Dolní Bělá,455
+558800,Dolní Hradiště,71
+558834,Druztová,808
+558851,Dýšina,2147
+558869,Heřmanova Huť,1987
+558877,Horní Bělá,601
+558885,Horní Bříza,4187
+558915,Hromnice,1369
+558931,Hvozd,266
+558940,Chotíkov,1316
+558966,Chrást,1961
+558974,Chříč,250
+558982,Jarov,145
+558991,Kaceřov,159
+559008,Kaznějov,3127
+559016,Nasavrky,92
+559024,Kopidlo,151
+559032,Koryta,127
+559041,Kozojedy,628
+559059,Kozolupy,1093
+559067,Kožlany,1527
+559075,Kralovice,3520
+559083,Krašovice,359
+559091,Krsy,269
+559105,Křelovice,241
+559121,Kunějovice,178
+559130,Kyšice,1138
+559148,Ledce,920
+559164,Líně,2951
+559172,Líšťany,809
+559202,Manětín,1164
+559211,Město Touškov,2472
+559237,Mladotice,566
+559245,Mrtník,349
+559253,Nadryby,131
+559261,Nečtiny,653
+559270,Nekmíř,551
+559288,Nevřeň,294
+559300,Nýřany,7074
+559318,Obora,601
+559326,Ostrov u Bezdružic,196
+559334,Pernarec,741
+559351,Plasy,2977
+559369,Plešnice,300
+559377,Pňovany,485
+559393,Přehýšov,621
+559423,Rochlov,313
+559431,Rybnice,653
+559482,Tis u Blatna,109
+559491,Tlučná,3438
+559504,Trnová,992
+559521,Třemošná,5147
+559555,Úlice,464
+559563,Úněšov,633
+559571,Úterý,449
+559580,Vejprnice,4664
+559601,Vochov,1865
+559628,Všeruby,1752
+559661,Zbůch,3207
+559679,Zruč-Senec,3546
+559695,Žihle,1310
+559709,Žilov,459
+559717,Rokycany,14997
+559725,Břasy,2339
+559733,Březina,402
+559741,Bujesily,85
+559750,Bušovice,662
+559768,Cekov,181
+559776,Dobřív,1399
+559792,Ejpovice,818
+559806,Hlohovice,376
+559814,Holoubkov,1462
+559822,Hrádek,2839
+559849,Hůrky,234
+559857,Cheznovice,769
+559903,Kařez,747
+559911,Klabava,513
+559920,Kladruby,166
+559946,Lhotka u Radnic,77
+559954,Liblín,262
+559962,Líšná,206
+559997,Mirošov,2284
+560006,Mlečice,330
+560014,Mýto,1632
+560057,Osek,1466
+560081,Podmokly,259
+560111,Přívětice,205
+560120,Radnice,1869
+560146,Sebečice,83
+560162,Strašice,2881
+560171,Budyně,53
+560189,Těně,305
+560197,Lažany,55
+560201,Nová Ves,106
+560219,Drachkov,197
+560227,Vejvanov,254
+560235,Veselá,329
+560243,Droužetice,131
+560251,Volduchy,1282
+560260,Zbiroh,2561
+560278,Mutěnice,278
+560286,Sokolov,23325
+560294,Březová,2783
+560308,Bublava,428
+560316,Bukovany,1563
+560324,Citice,884
+560332,Dasnice,261
+560341,Dolní Nivy,365
+560359,Habartov,4926
+560367,Horní Slavkov,5541
+560375,Chlum Svaté Maří,328
+560383,Chodov,13247
+560391,Kuřimany,47
+560405,Kladruby,132
+560413,Jindřichovice,545
+560421,Kaceřov,431
+560430,Zhoř u Tábora,171
+560448,Běleč,202
+560456,Krajková,964
+560464,Královské Poříčí,783
+560472,Kraslice,6767
+560481,Hlasivo,136
+560499,Kynšperk nad Ohří,4695
+560502,Libavské Údolí,546
+560511,Řemíčov,100
+560529,Dolní Hrachovice,129
+560537,Loket,3193
+560545,Lomnice,1418
+560553,Pohnánec,58
+560561,Nová Ves,230
+560570,Nové Sedlo,2648
+560588,Oloví,1769
+560596,Přebuz,77
+560600,Rotava,2941
+560618,Rovná,379
+560626,Rodná,95
+560634,Krátošice,120
+560642,Staré Sedlo,832
+560651,Stříbrná,453
+560669,Skrýchov u Malšic,151
+560677,Šindelová,306
+560685,Vintířov,1315
+560707,Vřesová,440
+560715,Tachov,14659
+560723,Benešovice,262
+560740,Bezdružice,941
+560758,Bor,5144
+560782,Cebiv,259
+560804,Částkov,362
+560812,Černošín,1215
+560839,Dlouhý Újezd,402
+560855,Erpužice,354
+560863,Halže,1098
+560898,Hošťka,478
+560901,Chodová Planá,2049
+560910,Chodský Újezd,840
+560928,Kladruby,1722
+560952,Konstantinovy Lázně,935
+560979,Kšice,245
+560987,Drunče,59
+560995,Rosička,68
+561002,Lesná,492
+561011,Lestkov,439
+561029,Světce,150
+561037,Vícemil,73
+561045,Smržov,113
+561053,Bednáreček,183
+561061,Horní Skrýchov,263
+561070,Pístina,116
+561088,Příbraz,280
+561096,Hojovice,85
+561100,Lidmaň,280
+561118,Bácovice,94
+561126,Bělá,57
+561134,Planá,5693
+561142,Černov,143
+561151,Přimda,1680
+561169,Rozvadov,857
+561177,Nová Buková,121
+561185,Staré Sedliště,1436
+561193,Staré Sedlo,306
+561207,Stráž,1406
+561215,Stříbro,8279
+561223,Studánka,581
+561231,Sulislav,229
+561240,Bořetice,102
+561258,Svojšín,466
+561266,Litohošť,88
+561274,Rovná,51
+561282,Lhota-Vlasenice,116
+561291,Trpísty,282
+561304,Třemešné,388
+561312,Buřenice,224
+561321,Chyšná,123
+561339,Chýstovice,46
+561347,Martinice u Onšova,52
+561355,Těchobuz,76
+561363,Zhořec,109
+561371,Krasíkovice,137
+561380,Česká Lípa,38263
+561398,Bezděz,361
+561401,Blatce,116
+561410,Blíževedly,639
+561428,Bohatice,255
+561436,Polesí,117
+561444,Brniště,1326
+561452,Stojčín,108
+561461,Jankov,44
+561479,Cvikov,4622
+561487,Střítež pod Křemešníkem,65
+561495,Doksy,5265
+561509,Probulov,76
+561517,Přeborov,143
+561525,Horosedly,162
+561533,Dubá,1726
+561541,Dubnice,654
+561550,Kožlí,54
+561568,Nové Hutě,103
+561576,Budkov,93
+561584,Holany,580
+561592,Horní Libchava,883
+561606,Horní Police,752
+561614,Chlum,281
+561622,Chotovice,191
+561631,Jablonné v Podještědí,3766
+561649,Lčovice,150
+561657,Janovice v Podještědí,93
+561665,Jestřebí,849
+561673,Křišťanov,94
+561681,Kamenický Šenov,3894
+561690,Hájek,49
+561703,Člunek,491
+561711,Blažejov,488
+561720,Kravaře,794
+561738,Krompach,187
+561746,Kunratice u Cvikova,643
+561754,Eš,64
+561762,Dobrá Voda u Pacova,108
+561771,Vysoká Lhota,16
+561789,Rodinov,233
+561797,Vystrkov,269
+561801,Bystrá,141
+561819,Mysletín,114
+561827,Mařenice,339
+561835,Mimoň,6594
+561843,Staré Bříště,86
+561851,Noviny pod Ralskem,317
+561860,Nový Bor,11664
+561878,Nový Oldřichov,834
+561886,Okna,359
+561894,Okrouhlá,596
+561908,Žirov,89
+561916,Pavlov,123
+561924,Dehtáře,127
+561932,Dobrá Voda,202
+561941,Proseč pod Křemešníkem,95
+561959,Polevsko,451
+561967,Olešná,565
+561975,Zajíčkov,229
+561983,Provodín,737
+561991,Prysk,474
+562009,Rynárec,659
+562017,Ralsko,2346
+562025,Skalice u České Lípy,1650
+562033,Útěchovice pod Stražištěm,114
+562041,Lesná,63
+562050,Sloup v Čechách,723
+562068,Rakovice,231
+562076,Sosnová,710
+562084,Jickovice,138
+562092,Stráž pod Ralskem,4139
+562106,Stružnice,1047
+562114,Stvolínky,331
+562122,Boudy,215
+562131,Svor,721
+562149,Minice,29
+562157,Nerestce,111
+562165,Zvíkovské Podhradí,207
+562173,Velenice,178
+562181,Křenovice,180
+562190,Olešná,141
+562203,Velký Valtinov,201
+562211,Varvažov,192
+562220,Volfartice,744
+562238,Vrchovany,123
+562246,Zahrádky,744
+562254,Paseky,191
+562262,Zákupy,3033
+562271,Temešvár,134
+562289,Vojníkov,92
+562297,Žandov,1953
+562301,Dolní Novosedly,267
+562319,Horní Slatina,135
+562327,Třebětice,329
+562335,Děčín,48254
+562343,Arnoltice,429
+562351,Benešov nad Ploučnicí,3655
+562360,Nová Ves nad Lužnicí,362
+562378,Staňkov,206
+562386,Hamr,352
+562394,Česká Kamenice,5173
+562408,Dobkovice,653
+562416,Dobrohošť,45
+562424,Županovice,52
+562432,Dolní Podluží,1175
+562441,Dolní Poustevna,1752
+562459,Polště,106
+562467,Dolní Pěna,442
+562475,Okrouhlá Radouň,218
+562483,Heřmanov,496
+562491,Kačlehy,119
+562505,Horní Podluží,851
+562513,Hřensko,266
+562521,Huntířov,825
+562530,Chřibská,1377
+562548,Bednárec,117
+562556,Jetřichovice,416
+562564,Jílové,5036
+562572,Jiřetín pod Jedlovou,675
+562581,Jiříkov,3629
+562599,Velký Ratmírov,238
+562602,Dolní Žďár,167
+562611,Krásná Lípa,3464
+562629,Vydří,123
+562637,Frahelž,157
+562645,Kytlice,486
+562653,Ponědrážka,80
+562661,Lipová,582
+562670,Ponědraž,120
+562688,Klec,162
+562696,Hadravova Rosička,53
+562700,Malá Veleň,451
+562718,Malšovice,1047
+562726,Báňovice,103
+562734,Nová Olešná,127
+562742,Bořetín,98
+562751,Mikulášovice,2156
+562769,Jilem,133
+562777,Rumburk,11255
+562785,Horní Němčice,85
+562793,Rybniště,734
+562807,Halámky,175
+562815,Dunajovice,232
+562823,Staré Křečany,1285
+562831,Hrachoviště,80
+562840,Domanín,440
+562858,Šluknov,5839
+562866,Mažice,143
+562874,Valkeřice,407
+562882,Varnsdorf,15292
+562891,Velká Bukovina,516
+562904,Hodonice,138
+562912,Velký Šenov,2064
+562921,Verneřice,1181
+562939,Veselé,391
+562947,Vilémov,885
+562955,Košín,103
+562963,Jedlany,76
+562971,Chomutov,48821
+562980,Bílence,262
+562998,Blatno,621
+563005,Boleboř,355
+563013,Březno,1462
+563021,Černovice,704
+563030,Krtov,164
+563048,Domašín,191
+563056,Droužkovice,866
+563064,Hora Svatého Šebestiána,378
+563072,Hrušovany,548
+563081,Chbany,658
+563099,Jirkov,20093
+563102,Kadaň,18854
+563111,Kalek,259
+563129,Klášterec nad Ohří,14552
+563137,Kovářská,1008
+563145,Chrbonín,163
+563153,Třebějice,74
+563161,Křimov,450
+563170,Svrabov,51
+563188,Libědice,239
+563196,Radimovice u Tábora,63
+563200,Málkov,1015
+563218,Mašťov,578
+563226,Měděnec,160
+563234,Meziříčí,185
+563242,Místo,434
+563251,Balkova Lhota,152
+563269,Okounov,447
+563277,Otvice,740
+563285,Perštejn,1180
+563293,Pětipsy,216
+563307,Drhovice,226
+563315,Kryštofovy Hamry,168
+563323,Radonice,1200
+563331,Rokle,462
+563340,Spořice,1560
+563358,Strupčice,1185
+563366,Bečice,79
+563374,Psárov,118
+563382,Údlice,1327
+563404,Vejprty,3006
+563412,Veliká Ves,352
+563439,Vilémov,642
+563447,Vlčeves,105
+563455,Nová Ves u Mladé Vožice,199
+563463,Vrskmaň,357
+563471,Všehrdy,153
+563480,Všestudy,179
+563498,Výsluní,306
+563501,Vysoká Pec,1188
+563510,Jablonec nad Nisou,48105
+563528,Albrechtice v Jizerských horách,351
+563536,Bedřichov,420
+563544,Libějice,122
+563552,Desná,3091
+563561,Držkov,597
+563579,Frýdštejn,870
+563587,Lom,179
+563595,Janov nad Nisou,1585
+563609,Jenišovice,1318
+563617,Jílové u Držkova,235
+563625,Haškovcova Lhota,74
+563633,Josefův Důl,940
+563641,Koberovy,1021
+563650,Dlouhá Lhota,170
+563668,Kořenov,968
+563676,Líšný,264
+563684,Loužnice,212
+563692,Lučany nad Nisou,1992
+563706,Malá Skála,1283
+563714,Maršovice,639
+563722,Černýšovice,81
+563731,Nová Ves nad Nisou,937
+563749,Pěnčín,2151
+563757,Plavy,1037
+563765,Drahov,150
+563773,Radčice,181
+563781,Rádlo,1039
+563790,Rychnov u Jablonce nad Nisou,2909
+563803,Skuhrov,646
+563811,Smržovka,3975
+563820,Tanvald,6178
+563838,Velké Hamry,2778
+563846,Vlastiboř,135
+563854,Zásada,938
+563862,Zlatá Olešnice,506
+563871,Železný Brod,6264
+563889,Liberec,112590
+563897,Žíšov,289
+563901,Bílá,977
+563919,Bílý Kostel nad Nisou,1113
+563927,Zadní Střítež,36
+563935,Bulovka,962
+563943,Cetenov,119
+563951,Únice,66
+563960,Český Dub,2954
+563978,Kubova Huť,98
+563986,Klenovice,702
+563994,Dolní Řasnice,585
+564028,Frýdlant,7563
+564036,Habartice,489
+564044,Hejnice,2838
+564052,Hlavice,225
+564061,Hodkovice nad Mohelkou,3064
+564079,Horní Řasnice,233
+564087,Poštovice,225
+564095,Hrádek nad Nisou,8253
+564109,Chotyně,1089
+564117,Chrastava,6426
+564125,Plchov,205
+564133,Jindřichovice pod Smrkem,653
+564141,Kobyly,393
+564150,Libochovičky,83
+564168,Krásný Les,490
+564176,Kryštofovo Údolí,439
+564184,Křižany,867
+564192,Páleč,221
+564206,Lázně Libverda,546
+564214,Počaply,100
+564222,Nestrašovice,58
+564231,Mníšek,1834
+564249,Chrást,222
+564257,Horčápsko,89
+564265,Nové Město pod Smrkem,3857
+564273,Svojšice,115
+564281,Oldřichov v Hájích,858
+564290,Osečná,1203
+564303,Pěnčín,730
+564311,Pertoltice,306
+564320,Zbenice,148
+564338,Županovice,80
+564346,Lazsko,215
+564354,Příšovice,1360
+564362,Vrančice,180
+564371,Raspenava,2903
+564389,Radětice,187
+564397,Rynoltice,870
+564401,Soběslavice,184
+564419,Cetyně,150
+564427,Světlá pod Ještědem,1027
+564435,Svijanský Újezd,453
+564443,Svijany,372
+564451,Sychrov,219
+564460,Šimonovice,1562
+564478,Narysov,285
+564486,Podlesí,1153
+564494,Višňová,1387
+564508,Dubno,368
+564516,Vlastibořice,358
+564524,Nepomuk,239
+564532,Všelibice,662
+564541,Zdislava,280
+564559,Bohostice,218
+564567,Litoměřice,23532
+564575,Bechlín,1360
+564583,Starosedlský Hrádek,147
+564591,Bohušovice nad Ohří,2468
+564605,Hlubyně,150
+564613,Brňany,488
+564621,Brozany nad Ohří,1345
+564630,Sedlice,276
+564648,Bříza,447
+564656,Budyně nad Ohří,2187
+564664,Bukovany,96
+564672,Ctiněves,389
+564681,Drahobudice,250
+564699,Černiv,160
+564702,Masojedy,115
+564711,Čížkovice,1547
+564729,Děčany,383
+564737,Dlažkovice,136
+564745,Dobříň,564
+564753,Doksany,475
+564761,Konojedy,299
+564770,Drahobuz,300
+564788,Prusice,95
+564796,Výžerky,176
+564800,Hradešín,582
+564818,Dušníky,454
+564826,Vrátkov,299
+564834,Evaň,301
+564842,Hlinná,295
+564851,Horní Beřkovice,1011
+564869,Březí,668
+564877,Hoštka,1812
+564885,Doubek,480
+564893,Hrobce,734
+564907,Nupaky,2212
+564915,Herink,1213
+564923,Chodouny,734
+564931,Chodovlice,158
+564940,Chotěšov,513
+564958,Chotiměř,282
+564966,Chotiněves,211
+564974,Káraný,866
+564982,Květnice,2105
+564991,Křenice,1093
+565008,Dobročovice,342
+565016,Keblice,408
+565024,Klapý,469
+565032,Kleneč,603
+565041,Břežany,126
+565059,Kostomlaty pod Řípem,429
+565067,Krabčice,962
+565075,Křesín,334
+565083,Křešice,1501
+565091,Kyškovice,314
+565105,Levín,161
+565113,Lhotka nad Labem,377
+565121,Liběšice,1555
+565130,Všesulov,113
+565148,Libkovice pod Řípem,548
+565156,Libochovany,597
+565164,Libochovice,3459
+565172,Libotenice,446
+565181,Děkov,247
+565199,Kolešov,156
+565202,Hracholusky,82
+565211,Lovečkovice,617
+565229,Lovosice,8925
+565237,Lukavec,378
+565245,Malé Žernoseky,745
+565253,Martiněves,822
+565261,Přílepy,241
+565270,Janov,154
+565288,Karlova Ves,127
+565296,Mlékojedy,232
+565300,Mnetěš,589
+565318,Mšené-lázně,1907
+565326,Švihov,79
+565334,Hvozd,179
+565342,Nové Dvory,390
+565351,Krakov,143
+565369,Krakovec,74
+565377,Malinová,109
+565385,Kozojedy,87
+565393,Ploskovice,466
+565407,Smilovice,83
+565415,Podsedice,693
+565423,Bdín,70
+565431,Polepy,1351
+565440,Kalivody,116
+565458,Prackovice nad Labem,650
+565466,Milý,219
+565474,Přestavlky,301
+565482,Račice,415
+565491,Račiněves,658
+565504,Řeřichy,102
+565512,Václavy,67
+565521,Radovesice,538
+565539,Sovínky,354
+565547,Rochov,146
+565555,Roudnice nad Labem,12973
+565563,Lipník,428
+565571,Vlkava,490
+565580,Plužná,266
+565598,Siřejovice,271
+565601,Slatina,299
+565610,Snědovice,786
+565628,Vinařice,302
+565636,Rohatsko,274
+565644,Mečeříž,582
+565652,Rabakov,62
+565661,Řitonice,87
+565679,Straškov-Vodochody,1135
+565695,Sulejovice,710
+565709,Štětí,8755
+565717,Terezín,2920
+565725,Veselice,124
+565733,Hrušov,236
+565741,Travčice,621
+565750,Bílá Hlína,122
+565768,Třebenice,1922
+565776,Třebívlice,850
+565784,Charvatce,380
+565792,Třebušín,614
+565806,Úpohlavy,288
+565814,Úštěk,2972
+565822,Mohelnice nad Jizerou,91
+565831,Vědomice,983
+565849,Velemín,1729
+565857,Velké Žernoseky,497
+565865,Vchynice,316
+565873,Vlastislav,169
+565881,Vražkov,453
+565890,Vrbice,579
+565903,Vrbičany,313
+565911,Vrutice,324
+565920,Sudoměř,104
+565938,Žabovřesky nad Ohří,276
+565946,Žalhostice,596
+565954,Židovice,397
+565962,Žitenice,1663
+565971,Louny,18635
+565989,Hlavenec,503
+565997,Bitozeves,536
+566004,Blatno,520
+566012,Blažim,300
+566021,Blšany,1082
+566039,Jizerní Vtelno,366
+566047,Košátky,236
+566055,Vřeskovice,341
+566063,Břvany,329
+566071,Všekary,105
+566080,Čečovice,105
+566098,Černovice,144
+566101,Štichov,85
+566128,Deštnice,250
+566136,Brnířov,453
+566144,Kanice,201
+566152,Domoušice,642
+566161,Úboč,159
+566179,Hradiště,197
+566187,Holedeč,652
+566195,Hříškov,403
+566209,Otov,116
+566217,Hřivice,645
+566233,Chlumčany,606
+566241,Chožov,593
+566250,Vlkanov,123
+566276,Hora Svatého Václava,66
+566284,Koštice,630
+566292,Mnichov,232
+566306,Krásný Dvůr,650
+566314,Kryry,2425
+566322,Lenešice,1449
+566331,Hvožďany,40
+566349,Libčeves,949
+566357,Liběšice,806
+566365,Poděvousy,249
+566373,Pelechy,85
+566381,Libořice,366
+566390,Hlince,96
+566403,Lipno,592
+566411,Lišany,156
+566420,Líté,216
+566438,Lubenec,1351
+566446,Loza,258
+566454,Měcholupy,1009
+566462,Lochousice,131
+566471,Bohy,128
+566489,Brodeslavy,81
+566497,Všehrdy,57
+566501,Nepomyšl,442
+566519,Nové Sedlo,617
+566527,Očihov,370
+566535,Panenský Týnec,457
+566543,Myslinka,285
+566551,Peruc,2375
+566560,Petrohrad,633
+566578,Pnětluky,374
+566586,Počedělice,305
+566594,Újezd nade Mží,117
+566608,Podbořanský Rohozec,166
+566616,Podbořany,6430
+566624,Postoloprty,4814
+566632,Černíkovice,88
+566641,Hlohovčice,177
+566659,Raná,249
+566667,Ročov,585
+566675,Vrbice,215
+566683,Dražovice,170
+566691,Vlčí,85
+566705,Borovno,97
+566713,Slavětín,677
+566721,Smolnice,451
+566730,Holovousy,59
+566748,Slatina,64
+566756,Bdeněves,820
+566764,Blažim,64
+566781,Pastuchovice,71
+566799,Všenice,294
+566802,Terešov,190
+566811,Kamenec,80
+566829,Toužetín,265
+566837,Němčovice,200
+566845,Skomelno,215
+566853,Tuchořice,707
+566861,Plískov,126
+566870,Velemyšleves,355
+566888,Olbramov,87
+566896,Veltěže,438
+566900,Růžová,601
+566918,Vinařice,246
+566926,Vrbno nad Lesy,221
+566934,Vroutek,1916
+566942,Raková,241
+566951,Výškov,483
+566969,Výrov,469
+566977,Zbrašín,410
+566985,Žatec,19677
+566993,Ostrovec-Lhotka,118
+567001,Lhota pod Radčem,323
+567019,Žiželice,459
+567027,Most,66757
+567043,Bečov,1508
+567051,Bělušice,235
+567060,Braňany,1231
+567078,Brandov,310
+567086,Příšov,338
+567108,Český Jiřetín,111
+567141,Havraň,665
+567167,Hora Svaté Kateřiny,487
+567175,Horní Jiřetín,2224
+567191,Klíny,192
+567221,Korozluky,273
+567248,Lišnice,206
+567256,Litvínov,23896
+567264,Lom,3889
+567272,Louka u Litvínova,759
+567281,Lužice,574
+567299,Malé Březno,251
+567302,Mariánské Radčice,469
+567311,Meziboří,4726
+567329,Nová Ves v Horách,497
+567337,Obrnice,2442
+567345,Patokryje,468
+567353,Polerady,237
+567361,Skršín,311
+567426,Želenice,518
+567442,Teplice,53927
+567451,Bílina,15988
+567469,Bořislav,421
+567477,Bystřany,2028
+567485,Bžany,944
+567507,Dubí,8557
+567515,Duchcov,9026
+567523,Háj u Duchcova,1386
+567531,Hostomice,1270
+567558,Hrob,2049
+567566,Hrobčice,1321
+567582,Jeníkov,886
+567604,Kladruby,450
+567612,Kostomlaty pod Milešovkou,924
+567621,Košťany,3310
+567639,Krupka,13719
+567647,Lahošť,707
+567655,Ledvice,562
+567698,Měrunice,319
+567701,Mikulov,223
+567710,Modlany,1175
+567728,Moldava,196
+567752,Novosedlice,2237
+567761,Ohníč,720
+567779,Osek,4730
+567787,Proboštov,2803
+567809,Rtyně nad Bílinou,853
+567833,Srbice,514
+567841,Světec,998
+567850,Újezdeček,911
+567868,Zabrušany,1171
+567876,Žalany,522
+567884,Žim,244
+567931,Dolní Zálezly,579
+567957,Habrovany,227
+567973,Homole u Panny,406
+568007,Chabařovice,2597
+568015,Chlumec,4359
+568023,Chuderov,1214
+568058,Libouchec,1945
+568091,Malé Březno,529
+568104,Malečov,861
+568147,Petrovice,975
+568155,Povrly,2337
+568163,Žermanice,373
+568180,Kružberk,239
+568198,Staré Těchanovice,135
+568201,Řehlovice,1488
+568210,Hať,2600
+568228,Darkovice,1383
+568236,Děhylov,764
+568244,Vřesina,1711
+568261,Budišovice,817
+568279,Mikolajice,298
+568287,Tašov,143
+568295,Telnice,729
+568309,Tisá,1027
+568317,Radkov,510
+568333,Štáblovice,727
+568341,Uhlířov,423
+568350,Velké Březno,2466
+568368,Hlubočec,579
+568376,Rohov,608
+568384,Zubrnice,230
+568392,Doloplazy,1364
+568406,Slatina,784
+568414,Havlíčkův Brod,24226
+568422,Velké Albrechtice,1191
+568431,Bordovice,678
+568449,Zbyslavice,668
+568457,Bojiště,298
+568465,Borek,125
+568473,Závišice,1175
+568481,Bernartice nad Odrou,1018
+568490,Čachotín,170
+568503,Česká Bělá,1148
+568511,Hostašovice,801
+568520,Číhošť,349
+568538,Dlouhá Ves,426
+568546,Kunín,1869
+568554,Rybí,1281
+568562,Heřmanice u Oder,362
+568571,Heřmánky,188
+568589,Mankovice,539
+568597,Dolní Krupá,446
+568601,Dolní Město,961
+568619,Druhanov,160
+568635,Golčův Jeníkov,2832
+568643,Kateřinice,705
+568651,Habry,1316
+568660,Havlíčkova Borová,988
+568678,Herálec,1176
+568686,Mošnov,776
+568694,Hněvkovice,672
+568708,Horní Krupá,624
+568716,Skotnice,892
+568724,Hradec,298
+568732,Ženklava,1190
+568741,Albrechtičky,733
+568759,Chotěboř,9228
+568767,Chrtníč,121
+568775,Pustějov,1012
+568783,Jedlá,87
+568791,Soběšovice,985
+568805,Jeřišno,275
+568813,Pražmo,912
+568821,Kámen,465
+568830,Řepiště,1943
+568848,Kamenná Lhota,278
+568856,Klokočov,111
+568864,Doubrava,1170
+568872,Charváty,959
+568881,Kojetín,176
+568899,Kozlov,232
+568902,Kožlí,868
+568911,Měrotín,280
+568929,Krásná Hora,513
+568937,Krátká Ves,127
+568945,Krucemburk,1592
+568953,Květinov,234
+568961,Vilémov,441
+568970,Kynice,104
+568988,Ledeč nad Sázavou,4838
+568996,Leškovice,94
+569003,Liboš,629
+569011,Leština u Světlé,563
+569020,Libice nad Doubravou,868
+569038,Lípa,1198
+569046,Lipnice nad Sázavou,663
+569054,Strukov,161
+569062,Lučice,657
+569071,Malčín,212
+569089,Maleč,633
+569097,Moravice,250
+569101,Třebom,205
+569119,Čavisov,515
+569127,Modlíkov,163
+569135,Císařov,323
+569143,Křenovice,454
+569151,Nová Ves u Leštiny,124
+569160,Nová Ves u Chotěboře,567
+569178,Bohuslávky,322
+569186,Okrouhlice,1374
+569194,Grymov,170
+569208,Olešenka,182
+569216,Olešná,377
+569224,Oudoleň,371
+569232,Ovesná Lhota,171
+569241,Pavlov,140
+569259,Dolní Nětčice,260
+569267,Hlinsko,228
+569275,Horní Nětčice,237
+569283,Kladníky,155
+569291,Pohled,723
+569305,Chromeč,561
+569313,Prosíčka,152
+569321,Přibyslav,4138
+569330,Ostružná,192
+569348,Příseka,441
+569356,Česká Ves,2369
+569364,Radostín,145
+569372,Krchleby,170
+569381,Mírov,366
+569399,Rozsochatec,548
+569402,Rušinov,162
+569411,Rybníček,77
+569429,Sázavka,328
+569437,Bratrušov,642
+569445,Vikýřovice,2366
+569453,Velké Kunětice,524
+569461,Skryje,202
+569470,Skuhrov,323
+569488,Slavíkov,313
+569496,Podolí,314
+569500,Horní Lhota,883
+569518,Sobíňov,732
+569526,Milotice nad Opavou,444
+569534,Stříbrné Hory,237
+569542,Horní Újezd,431
+569551,Nové Heřminovy,351
+569569,Světlá nad Sázavou,6468
+569577,Oborná,452
+569585,Šlapanov,790
+569593,Štoky,2003
+569607,Býkov-Láryšov,168
+569615,Tis,399
+569623,Trpišovice,168
+569631,Sviadnov,2263
+569640,Uhelná Příbram,509
+569658,Úsobí,721
+569666,Hladké Životice,1059
+569674,Vepříkov,348
+569682,Veselý Žďár,615
+569691,Věž,834
+569704,Věžnice,530
+569712,Vilémov,983
+569721,Vilémovice,270
+569739,Vlkanov,50
+569747,Vrchy,227
+569755,Trnávka,785
+569771,Suchonice,187
+569780,Ždírec nad Doubravou,3107
+569798,Horní Loděnice,347
+569801,Žižkovo Pole,402
+569810,Hradec Králové,97153
+569828,Babice,217
+569836,Barchov,288
+569844,Lužice,417
+569852,Běleč nad Orlicí,427
+569861,Benátky,122
+569879,Blešno,440
+569887,Boharyně,603
+569895,Dobroslavice,816
+569909,Chvalíkovice,690
+569917,Černilov,2492
+569925,Černožice,1131
+569933,Čistěves,195
+569941,Divec,272
+569950,Čermná ve Slezsku,406
+569968,Dobřenice,585
+569976,Dohalice,445
+569984,Dolní Přím,769
+569992,Habřina,317
+570001,Hlušice,765
+570010,Hněvčeves,180
+570028,Holohlavy,931
+570036,Větřkovice,792
+570044,Hořiněves,727
+570052,Hrádek,188
+570061,Špičky,278
+570079,Týn nad Bečvou,876
+570087,Humburky,411
+570095,Vyšehoří,278
+570109,Chlumec nad Cidlinou,5713
+570117,Šléglov,40
+570125,Chudeřice,273
+570133,Jeníkovice,523
+570141,Drozdov,358
+570150,Káranice,217
+570168,Klamoš,405
+570176,Kosice,351
+570184,Kosičky,354
+570192,Králíky,398
+570206,Kratonohy,626
+570214,Kunčice,387
+570222,Lejšovka,224
+570231,Lhota pod Libčany,1030
+570249,Libčany,940
+570257,Libníkovice,183
+570265,Librantice,672
+570273,Libřice,309
+570281,Stavenice,139
+570290,Lišice,162
+570303,Lodín,429
+570311,Lochenice,604
+570320,Lovčice,729
+570338,Zborov,250
+570346,Janová,786
+570354,Lužany,127
+570362,Lužec nad Cidlinou,524
+570371,Ústí,624
+570397,Měník,658
+570401,Mlékosrby,244
+570419,Mokrovousy,356
+570427,Myštěves,206
+570435,Mžany,462
+570443,Neděliště,376
+570451,Nechanice,2536
+570478,Nepolisy,1000
+570494,Nové Město,417
+570508,Nový Bydžov,7338
+570516,Ohnišťany,347
+570524,Olešnice,389
+570532,Osice,569
+570541,Osičky,157
+570567,Petrovice,294
+570575,Písek,301
+570648,Prasek,632
+570656,Praskačka,1182
+570672,Předměřice nad Labem,2017
+570681,Převýšov,359
+570702,Račice nad Trotinou,150
+570711,Radíkovice,205
+570729,Radostov,138
+570745,Roudnice,813
+570753,Prodašice,85
+570761,Ujkovice,113
+570770,Loukov,208
+570788,Bradlec,1456
+570796,Sendražice,445
+570800,Skalice,676
+570818,Dalovice,271
+570826,Kosmonosy,5451
+570834,Skřivany,1157
+570842,Vinec,279
+570851,Sloupno,535
+570869,Smidary,1601
+570877,Smiřice,3206
+570885,Smržov,544
+570893,Obrubce,249
+570907,Sovětice,244
+570915,Stará Voda,143
+570923,Přepeře,118
+570931,Stěžery,2193
+570940,Dolní Stakory,332
+570958,Stračov,315
+570966,Střezetice,390
+570974,Kolomuty,456
+570982,Tuřice,527
+570991,Ctiměřice,148
+571008,Syrovátka,475
+571016,Šaplava,114
+571024,Těchlovice,370
+571032,Pěčice,223
+571041,Třebechovice pod Orebem,5955
+571059,Třesovice,279
+571067,Doubravička,164
+571075,Kluky,73
+571083,Vinary,474
+571091,Všestary,1800
+571105,Výrava,449
+571113,Vysoká nad Labem,1846
+571121,Niměřice,311
+571130,Zachrašťany,268
+571148,Rokytovec,186
+571156,Nemyslovice,168
+571164,Chrudim,24053
+571172,Kobylnice,169
+571181,Běstvina,578
+571199,Bratřínov,216
+571202,Bojanov,647
+571211,Klínec,847
+571229,Bořice,196
+571237,Bousov,239
+571245,Bylany,485
+571253,Ctětín,263
+571261,Kytín,645
+571270,Čankovice,460
+571288,Zahořany,360
+571296,České Lhotice,123
+571300,Dědová,125
+571318,Roblín,251
+571326,Lichoceves,400
+571334,Okoř,122
+571342,Svrkyně,328
+571351,Úholičky,842
+571377,Hamry,231
+571385,Heřmanův Městec,5026
+571393,Hlinsko,9705
+571407,Hluboká,198
+571415,Xaverov,58
+571423,Zichovec,209
+571431,Vrbičany,226
+571440,Holetín,808
+571458,Honbice,175
+571466,Horka,442
+571474,Horní Bradlo,435
+571482,Hošťalovice,144
+571491,Hrochův Týnec,2347
+571504,Hroubovice,340
+571512,Kutrovice,115
+571521,Neprobylice,162
+571539,Chrast,3200
+571547,Chroustovice,1280
+571555,Líský,110
+571563,Jenišovice,438
+571571,Kameničky,789
+571580,Kladno,231
+571598,Zájezd,145
+571601,Libovice,395
+571610,Kočí,742
+571628,Kostelec u Heřmanova Městce,395
+571636,Němčice,402
+571644,Štíhlice,238
+571652,Krásné,150
+571661,Krouna,1406
+571679,Oplany,116
+571687,Klášterní Skalice,128
+571695,Leština,371
+571709,Leštinka,173
+571717,Kšely,241
+571725,Libkov,86
+571733,Liboměřice,179
+571741,Třebonín,133
+571750,Lozice,165
+571768,Lukavice,936
+571776,Luže,2645
+571784,Libiš,2478
+571792,Kozomín,503
+571806,Nová Ves u Bakova,306
+571814,Zdětín,649
+571822,Míčov-Sušice,270
+571831,Miřetice,1333
+571849,Chudíř,248
+571857,Mladoňovice,329
+571865,Mukařov,215
+571873,Morašice,820
+571881,Strážiště,134
+571890,Nabočany,131
+571903,Načešice,674
+571911,Nasavrky,1716
+571920,Nové Hrady,313
+571938,Ptýrov,320
+571946,Branžež,284
+571954,Sudovo Hlavno,530
+571962,Orel,806
+571971,Kováň,161
+571989,Dobšín,303
+571997,Neveklovice,77
+572004,Perálec,264
+572012,Kovanec,117
+572021,Vrátno,161
+572039,Podhořany u Ronova,270
+572047,Kyje,90
+572063,Pokřikov,256
+572071,Prachovice,1472
+572080,Proseč,2141
+572098,Prosetín,809
+572101,Předhradí,408
+572110,Přestavlky,201
+572128,Vrbice,155
+572136,Kozojedy,166
+572144,Sekeřice,117
+572152,Raná,380
+572161,Ronov nad Doubravou,1694
+572179,Rosice,1379
+572187,Slavhostice,132
+572195,Želivsko,41
+572209,Řepníky,396
+572217,Řestoky,477
+572225,Seč,1890
+572233,Řídký,58
+572241,Skuteč,5096
+572250,Březinky,125
+572268,Slatiňany,4221
+572276,Sobětuchy,1025
+572284,Hartinkov,54
+572292,Vrážné,64
+572306,Stradouň,180
+572314,Střemošice,185
+572322,Studnice,451
+572331,Svídnice,427
+572349,Svratouch,927
+572357,Desná,371
+572365,Horní Újezd,446
+572373,Poříčí u Litomyšle,532
+572381,Tisovec,352
+572390,Trhová Kamenice,1021
+572403,Trojovice,183
+572411,Třemošnice,3355
+572420,Tuněchody,619
+572438,Nová Ves u Jarošova,67
+572446,Úhřetice,497
+572454,Vápenný Podol,292
+572462,Včelákov,567
+572471,Vejvanovice,300
+572489,Vinary,132
+572497,Vítanov,484
+572501,Vojtěchov,393
+572519,Biskupice,480
+572527,Vortová,234
+572535,Vrbatův Kostelec,376
+572543,Všeradov,138
+572551,Vysočina,710
+572560,Banín,297
+572578,Zaječice,1049
+572586,Bělá nad Svitavou,479
+572594,Kukle,90
+572608,Nová Sídla,265
+572616,Tržek,160
+572624,Útěchov,354
+572632,Borušov,169
+572641,Žumberk,286
+572659,Jičín,16489
+572667,Bašnice,217
+572675,Běchary,273
+572683,Dětřichov u Moravské Třebové,187
+572691,Hradec nad Svitavou,1700
+572705,Boháňka,265
+572713,Javorník,442
+572721,Opatovec,738
+572730,Chmelík,210
+572748,Karle,438
+572756,Tetín,156
+572764,Chrtníky,113
+572772,Bystřice,363
+572781,Cerekvice nad Bystřicí,804
+572799,Časy,229
+572802,Malé Výkleky,138
+572811,Češov,256
+572829,Dětenice,756
+572837,Dobrá Voda u Hořic,627
+572845,Lány u Dašic,173
+572853,Pravy,124
+572861,Křičeň,315
+572870,Němčice,859
+572888,Újezd u Sezemic,238
+572896,Černá u Bohdanče,708
+572900,Holín,643
+572918,Holovousy,572
+572926,Hořice,8650
+572934,Stéblová,338
+572942,Plch,102
+572951,Podůlšany,156
+572969,Chomutice,601
+572977,Dubany,328
+572985,Třebosice,271
+572993,Jeřice,407
+573001,Jičíněves,674
+573019,Holotín,59
+573027,Sovolusky,121
+573035,Morašice,96
+573043,Kněžnice,276
+573051,Konecchlumí,419
+573060,Kopidlno,2196
+573078,Neratov,175
+573086,Lískovice,245
+573094,Lázně Bělohrad,3756
+573108,Libáň,1898
+573116,Libošovice,528
+573124,Libuň,834
+573132,Starý Bydžov,452
+573141,Lukavec u Hořic,334
+573159,Lužany,625
+573167,Markvartice,517
+573175,Miletín,970
+573183,Zelenecká Lhota,185
+573191,Sadová,316
+573205,Mladějov,572
+573213,Mlázovice,560
+573221,Rohoznice,329
+573230,Nemyčeves,354
+573248,Nová Paka,9167
+573256,Šárovcova Lhota,215
+573264,Osek,236
+573272,Ostroměř,1331
+573281,Ostružno,102
+573299,Pecka,1336
+573302,Svatojanský Újezd,96
+573311,Podhorní Újezd a Vojice,641
+573329,Podhradí,499
+573337,Dřevěnice,304
+573345,Podůlší,253
+573353,Bukvice,178
+573361,Soběraz,97
+573370,Radim,481
+573388,Litoboř,111
+573400,Loučky,161
+573418,Martinice v Krkonoších,621
+573426,Anenská Studánka,199
+573434,Lhota,937
+573442,Samšina,272
+573451,Sběř,334
+573469,Slatiny,548
+573477,Sobčice,296
+573485,Lesůňky,80
+573493,Sobotka,2440
+573507,Stará Paka,2205
+573515,Kunětice,448
+573523,Staré Smrkovice,271
+573531,Puchlovice,117
+573540,Střevač,282
+573558,Boňkov,77
+573566,Bělá,222
+573574,Chřenovice,148
+573582,Víska,185
+573591,Pohleď,74
+573604,Služátky,163
+573612,Třebnouševes,298
+573621,Hvozdnice,332
+573639,Třtěnice,345
+573647,Tuř,139
+573655,Úbislavice,484
+573663,Údrnice,333
+573671,Úhlejov,138
+573680,Újezd pod Troskami,372
+573698,Úlibice,340
+573701,Valdice,1293
+573710,Kobylice,264
+573728,Veliš,196
+573736,Vidochov,375
+573744,Zdechovice,164
+573752,Vitiněves,341
+573761,Volanice,223
+573779,Máslojedy,223
+573787,Klešice,434
+573795,Vršce,253
+573809,Vysoké Veselí,902
+573817,Smrček,138
+573825,Železnice,1432
+573833,Žeretice,245
+573841,Židovice,100
+573850,Žlunice,244
+573868,Náchod,20475
+573876,Zderaz,275
+573884,Bezděkov nad Metují,637
+573892,Bohuslavice,1042
+573906,Borová,229
+573914,Božanov,393
+573922,Broumov,7288
+573931,Brzice,246
+573949,Biskupice,80
+573957,Černčice,481
+573965,Červený Kostelec,8460
+573973,Česká Čermná,517
+573981,Česká Metuje,308
+573990,Česká Skalice,5117
+574007,Kněžice,144
+574015,Dolany,746
+574023,Dolní Radechová,779
+574031,Hejtmánkovice,591
+574040,Heřmanice,433
+574058,Heřmánkovice,489
+574066,Horní Radechová,534
+574074,Hořičky,588
+574082,Hronov,6237
+574091,Žlebské Chvalovice,144
+574104,Ostrov,185
+574112,Chvalkovice,826
+574121,Jaroměř,12792
+574139,Jasenná,741
+574147,Jestřebí,172
+574155,Jetřichov,447
+574163,Hynčice,191
+574171,Křinice,438
+574180,Lhota pod Hořičkami,280
+574198,Spojil,542
+574201,Horka u Staré Paky,233
+574210,Machov,1072
+574228,Martínkovice,530
+574236,Mezilečí,150
+574244,Mezilesí,250
+574252,Meziměstí,2384
+574261,Nahořany,636
+574279,Nové Město nad Metují,9427
+574287,Nový Hrádek,898
+574295,Nový Ples,366
+574309,Bezděčí u Trnávky,187
+574317,Otovice,339
+574325,Gruna,256
+574333,Radkov,124
+574341,Police nad Metují,4235
+574350,Provodov-Šonov,1214
+574368,Přibyslav,207
+574376,Rasošky,708
+574384,Rožnov,396
+574392,Sázava,560
+574406,Rychnovek,755
+574422,Slatina nad Úpou,313
+574431,Slavětín nad Metují,260
+574449,Kosořín,202
+574457,Slavoňov,317
+574465,Stárkov,646
+574481,Studnice,1185
+574490,Suchý Důl,410
+574511,Šonov,304
+574538,Teplice nad Metují,1659
+574546,Kramolna,1088
+574554,Velichovky,774
+574562,Velká Jesenice,751
+574571,Velké Petrovice,422
+574589,Velký Třebešov,334
+574597,Vilantice,205
+574601,Vlkov,380
+574627,Vršovka,146
+574635,Vysoká Srbská,302
+574643,Vysokov,543
+574651,Zábrodí,597
+574660,Zaloňov,464
+574686,Žďár nad Metují,670
+574694,Žďárky,599
+574708,Žernov,331
+574724,Barchov,342
+574741,Bezděkov,336
+574767,Lázně Bohdaneč,3440
+574783,Borek,281
+574791,Brloh,228
+574805,Břehy,1152
+574813,Bukovina nad Labem,246
+574821,Bukovina u Přelouče,86
+574830,Bukovka,417
+574848,Býšť,1683
+574856,Čeperka,1213
+574864,Čepí,475
+574899,Dašice,2754
+574902,Dolany,437
+574911,Dolní Roveň,2133
+574929,Dolní Ředice,1074
+574953,Dříteč,660
+574961,Hlavečník,289
+574988,Holice,6816
+574996,Horní Jelení,2156
+575011,Horní Ředice,1095
+575046,Hrobice,277
+575054,Choltice,1252
+575062,Choteč,360
+575071,Chvaletice,2969
+575089,Chvojenec,862
+575097,Chýšť,208
+575101,Jankovice,355
+575119,Jaroslav,262
+575127,Jedousov,176
+575135,Jeníkovice,251
+575143,Jezbořice,409
+575151,Kasalice,220
+575178,Kladruby nad Labem,652
+575194,Kojice,454
+575232,Kostěnice,586
+575259,Labské Chrčice,315
+575305,Libišany,692
+575313,Lipoltice,440
+575330,Litošice,162
+575372,Mikulovice,1365
+575381,Mokošín,174
+575399,Moravany,1899
+575429,Opatovice nad Labem,2939
+575437,Ostřešany,1140
+575445,Ostřetín,913
+575461,Poběžovice u Holic,319
+575470,Poběžovice u Přelouče,127
+575500,Přelouč,10678
+575518,Přelovice,239
+575526,Přepychy,84
+575534,Ráby,600
+575542,Radhošť,162
+575551,Rohovládova Bělá,696
+575569,Rohoznice,268
+575577,Rokytno,974
+575593,Rybitví,1525
+575607,Řečany nad Labem,1423
+575615,Selmice,144
+575623,Semín,638
+575640,Sezemice,4508
+575658,Slepotice,473
+575666,Sopřeč,316
+575682,Srch,1797
+575704,Staré Hradiště,2198
+575712,Staré Jesenčany,431
+575721,Staré Ždánice,760
+575739,Starý Mateřov,962
+575755,Stojice,222
+575763,Strašov,356
+575771,Svinčany,591
+575780,Svojšice,291
+575810,Tetov,169
+575828,Trusnov,222
+575844,Turkovice,330
+575861,Týnišťko,160
+575879,Uhersko,441
+575887,Úhřetická Lhota,347
+575909,Újezd u Přelouče,233
+575917,Urbanice,65
+575925,Valy,533
+575933,Vápno,126
+575941,Veliny,500
+575968,Veselí,408
+575984,Vlčí Habřina,329
+575992,Voleč,385
+576000,Vysoké Chvojno,442
+576018,Vyšehněvice,261
+576026,Zdechovice,706
+576042,Žáravice,118
+576051,Živanice,1029
+576069,Rychnov nad Kněžnou,11641
+576077,Albrechtice nad Orlicí,1027
+576085,Bačetín,392
+576093,Bartošovice v Orlických horách,226
+576107,Bílý Újezd,811
+576115,Bohdašín,209
+576123,Bolehošť,663
+576131,Borohrádek,2093
+576140,Borovnice,414
+576166,Bystré,270
+576174,Byzhradec,205
+576182,Častolovice,1690
+576191,Čermná nad Orlicí,1101
+576204,Černíkovice,829
+576212,České Meziříčí,2050
+576221,Čestice,586
+576247,Deštné v Orlických horách,561
+576263,Dobré,889
+576271,Dobruška,6666
+576280,Dobřany,130
+576301,Doudleby nad Orlicí,1834
+576310,Chleny,211
+576328,Janov,122
+576336,Javornice,1125
+576352,Jílovice,308
+576361,Kostelec nad Orlicí,6420
+576387,Kostelecké Horky,183
+576395,Kounov,241
+576409,Králova Lhota,268
+576425,Kvasiny,1682
+576433,Ledce,354
+576441,Lhoty u Potštejna,349
+576450,Liberk,698
+576468,Lično,667
+576476,Lípa nad Orlicí,639
+576492,Lukavice,651
+576506,Lupenice,275
+576522,Mokré,185
+576549,Nová Ves,247
+576557,Očelice,234
+576565,Ohnišov,515
+576573,Olešnice v Orlických horách,401
+576581,Olešnice,493
+576590,Opočno,3219
+576603,Orlické Záhoří,208
+576611,Osečnice,300
+576620,Pěčín,489
+576654,Podbřezí,594
+576662,Pohoří,682
+576671,Potštejn,1002
+576689,Přepychy,653
+576701,Rokytnice v Orlických horách,2169
+576727,Rybná nad Zdobnicí,405
+576735,Říčky v Orlických horách,121
+576743,Sedloňov,216
+576751,Semechnice,449
+576778,Skuhrov nad Bělou,1156
+576786,Slatina nad Zdobnicí,882
+576794,Sněžné,145
+576808,Solnice,2428
+576816,Synkov-Slemeno,488
+576824,Trnov,772
+576832,Třebešov,326
+576841,Tutleky,332
+576859,Týniště nad Orlicí,6258
+576875,Val,304
+576883,Vamberk,4642
+576891,Voděrady,730
+576921,Záměl,658
+576930,Zdelov,270
+576948,Zdobnice,200
+576956,Žďár nad Orlicí,546
+576964,Semily,8295
+576972,Bělá,286
+576981,Benecko,1148
+576999,Benešov u Semil,881
+577006,Bozkov,598
+577014,Bradlecká Lhota,234
+577031,Bukovina u Čisté,219
+577049,Bystrá nad Jizerou,124
+577057,Čistá u Horek,602
+577073,Háje nad Jizerou,676
+577081,Harrachov,1431
+577111,Holenice,99
+577120,Horní Branná,1877
+577146,Hrubá Skála,635
+577154,Chuchelna,993
+577162,Jablonec nad Jizerou,1672
+577171,Jesenný,518
+577189,Jestřabí v Krkonoších,258
+577197,Jilemnice,5503
+577201,Kacanovy,235
+577219,Karlovice,908
+577227,Klokočí,212
+577235,Košťálov,1694
+577243,Kruh,526
+577294,Libštát,920
+577308,Lomnice nad Popelkou,5726
+577316,Mírová pod Kozákovem,1784
+577324,Modřišice,443
+577332,Mříčná,592
+577341,Nová Ves nad Popelkou,702
+577359,Ohrazenice,1145
+577367,Olešnice,235
+577375,Levínská Olešnice,341
+577391,Peřimov,289
+577405,Poniklá,1118
+577413,Přepeře,1068
+577421,Příkrý,241
+577430,Radostná pod Kozákovem,448
+577448,Rakousy,103
+577456,Rokytnice nad Jizerou,2541
+577464,Roprachtice,304
+577472,Rovensko pod Troskami,1393
+577481,Roztoky u Semil,114
+577499,Roztoky u Jilemnice,1113
+577529,Slaná,678
+577545,Stružinec,696
+577553,Studenec,1856
+577561,Svojek,189
+577570,Syřenov,237
+577596,Tatobity,623
+577600,Troskovice,83
+577626,Turnov,15028
+577642,Veselá,244
+577651,Víchová nad Jizerou,862
+577669,Vítkovice,379
+577677,Všeň,627
+577685,Vyskeř,411
+577693,Vysoké nad Jizerou,1298
+577707,Záhoří,524
+577723,Žernov,251
+577731,Svitavy,16530
+577774,Benátky,404
+577812,Bohuňov,128
+577821,Bohuňovice,114
+577839,Borová,1053
+577863,Brněnec,1230
+577871,Březina,331
+577898,Březiny,142
+577910,Budislav,516
+577928,Bystré,1578
+577936,Cerekvice nad Loučnou,902
+577944,Čistá,1065
+577961,Dětřichov,410
+577979,Poustka,179
+577987,Dlouhá Loučka,573
+577995,Dolní Újezd,1979
+578002,Velký Luh,182
+578011,Chodov,130
+578029,Vysoká Pec,380
+578037,Hartmanice,263
+578045,Krásný Les,352
+578053,Horky,149
+578061,Ostřetice,76
+578070,Lomec,126
+578088,Biřkov,134
+578096,Chornice,872
+578100,Chotěnov,136
+578118,Chotovice,163
+578126,Chrastavec,241
+578134,Janov,1030
+578142,Janůvky,61
+578151,Jaroměřice,1202
+578169,Jarošov,194
+578177,Kovčín,86
+578185,Jedlová,1096
+578193,Jevíčko,2869
+578207,Kamenec u Poličky,604
+578215,Kamenná Horka,362
+578223,Nehodiv,86
+578231,Koclířov,725
+578240,Hamry,122
+578258,Korouhev,804
+578266,Koruna,164
+578274,Křenov,400
+578282,Kunčina,1412
+578291,Květná,430
+578304,Lavičné,124
+578312,Zborovy,133
+578321,Újezd u Plánice,124
+578339,Linhartice,635
+578347,Litomyšl,10753
+578355,Lubná,951
+578363,Makov,347
+578371,Malíkov,104
+578380,Městečko Trnávka,1439
+578398,Mikuleč,266
+578401,Mladějov na Moravě,467
+578410,Maňovice,48
+578428,Morašice,735
+578436,Slatina,97
+578444,Moravská Třebová,9767
+578452,Nedvězí,190
+578461,Mezihoří,73
+578479,Oldřiš,674
+578487,Opatov,1140
+578495,Čímice,169
+578509,Osík,1061
+578517,Domoraz,54
+578525,Frymburk,112
+578533,Nezamyslice,202
+578541,Jarov,222
+578550,Pohledy,314
+578568,Čmelíny,127
+578576,Polička,9207
+578584,Pomezí,1317
+578592,Třebčice,115
+578606,Lhůta,216
+578614,Tojice,109
+578622,Příluka,169
+578631,Pustá Kamenice,312
+578649,Pustá Rybná,164
+578657,Radiměř,1239
+578665,Dražeň,172
+578673,Rohozná,632
+578681,Rozhraní,311
+578690,Rozstání,262
+578703,Rudná,137
+578711,Rychnov na Moravě,618
+578720,Sádek,566
+578738,Sebranice,997
+578746,Sedliště,231
+578754,Sklené,247
+578762,Slatina,165
+578771,Kočín,120
+578789,Staré Město,1042
+578797,Štichovice,119
+578801,Stašov,267
+578819,Strakov,270
+578827,Zahrádka,166
+578835,Suchá Lhota,82
+578843,Svojanov,358
+578851,Široký Důl,395
+578860,Študlov,115
+578878,Telecí,426
+578886,Trpín,450
+578894,Trstěnice,570
+578908,Třebařov,933
+578916,Újezdec,118
+578924,Velečín,65
+578932,Vendolí,1000
+578941,Vidlatá Seč,303
+578959,Víska u Jevíčka,184
+578967,Vítějeves,441
+578975,Vranová Lhota,447
+578983,Tatiná,250
+578991,Vysoká,40
+579009,Medový Újezd,283
+579017,Kakejcov,112
+579025,Trutnov,30465
+579033,Kornatice,287
+579041,Batňovice,803
+579050,Bernartice,919
+579068,Bílá Třemešná,1388
+579076,Bílé Poličany,170
+579084,Mešno,84
+579092,Borovnice,383
+579106,Čermná,422
+579114,Černý Důl,687
+579122,Dolní Branná,1044
+579131,Příkosice,425
+579149,Dolní Dvůr,255
+579157,Dolní Kalná,702
+579165,Dolní Lánov,838
+579173,Dolní Olešnice,378
+579181,Doubravice,393
+579190,Dubenec,691
+579203,Dvůr Králové nad Labem,15653
+579211,Hajnice,1104
+579220,Havlovice,1023
+579238,Horní Brusnice,450
+579246,Trokavec,116
+579254,Horní Kalná,372
+579262,Horní Maršov,964
+579271,Horní Olešnice,318
+579289,Vísky,65
+579297,Hostinné,4231
+579301,Hřibojedy,235
+579319,Chotěvice,1053
+579327,Choustníkovo Hradiště,649
+579335,Chvaleč,651
+579343,Štítov,54
+579351,Janské Lázně,686
+579360,Těšovice,275
+579378,Jívka,612
+579386,Klášterská Lhota,239
+579394,Kocbeře,527
+579408,Kohoutov,305
+579416,Kuks,266
+579424,Kunčice nad Labem,603
+579432,Lánov,1819
+579441,Lanžov,217
+579459,Ctiboř,332
+579467,Skapce,128
+579475,Libňatov,419
+579483,Libotov,175
+579491,Vranov,210
+579505,Malá Úpa,159
+579513,Malé Svatoňovice,1623
+579530,Maršov u Úpice,194
+579548,Mladé Buky,2355
+579556,Mostek,1207
+579564,Nemojov,847
+579581,Pec pod Sněžkou,740
+579599,Pilníkov,1236
+579602,Prosečné,602
+579629,Radvanice,978
+579637,Rtyně v Podkrkonoší,2913
+579645,Rudník,2056
+579661,Staré Buky,676
+579696,Strážné,231
+579726,Suchovršice,373
+579734,Svoboda nad Úpou,2031
+579742,Špindlerův Mlýn,1180
+579751,Trotina,95
+579769,Třebihošť,465
+579777,Úpice,5587
+579785,Velké Svatoňovice,1277
+579793,Velký Vřešťov,256
+579815,Vítězná,1520
+579823,Vlčice,581
+579831,Vlčkovice v Podkrkonoší,366
+579858,Vrchlabí,12375
+579866,Zlatá Olešnice,217
+579874,Žacléř,3169
+579891,Ústí nad Orlicí,14309
+579947,Brandýs nad Orlicí,1319
+579963,Bučina,256
+579971,Bystřec,1137
+579980,Cotkytle,386
+579998,Čenkovice,192
+580015,Červená Voda,2996
+580023,Česká Rybná,392
+580031,Česká Třebová,15284
+580040,České Heřmanice,619
+580058,České Libchavy,669
+580066,České Petrovice,156
+580074,Damníkov,709
+580091,Dobříkov,588
+580112,Dolní Čermná,1358
+580121,Dolní Dobrouč,2638
+580147,Libchavy,1833
+580163,Dolní Morava,418
+580210,Džbánov,375
+580228,Hejnice,217
+580261,Hnátnice,825
+580279,Horní Čermná,1003
+580295,Horní Heřmanice,465
+580325,Sloupnice,1863
+580333,Horní Třešňovec,650
+580341,Hrušová,414
+580350,Choceň,8796
+580376,Jablonné nad Orlicí,3154
+580392,Jamné nad Orlicí,735
+580406,Javorník,247
+580414,Jehnědí,335
+580422,Kameničná,354
+580431,Klášterec nad Orlicí,934
+580465,Koldín,369
+580481,Králíky,4197
+580490,Krasíkov,306
+580503,Kunvald,953
+580511,Lanškroun,9963
+580538,Letohrad,6550
+580562,Libecina,205
+580571,Lichkov,500
+580589,Líšnice,784
+580619,Lubník,377
+580627,Lukavice,1243
+580635,Luková,769
+580643,Mistrovice,652
+580651,Mladkov,551
+580660,Mostek,276
+580678,Nasavrky,146
+580686,Nekoř,1006
+580694,Němčice,1039
+580708,Svatý Jiří,297
+580716,Orlické Podhůří,697
+580724,Orličky,281
+580732,Ostrov,721
+580741,Oucmanice,255
+580759,Pastviny,395
+580767,Petrovice,270
+580775,Písečná,600
+580783,Plchovice,73
+580805,Podlesí,272
+580821,Přívrat,360
+580830,Pustina,63
+580848,Rudoltice,1978
+580872,Řetová,701
+580881,Řetůvka,287
+580902,Seč,158
+580929,Skořenice,420
+580945,Slatina,467
+580961,Sopotnice,956
+580970,Sruby,601
+580988,Strážná,108
+580996,Studené,191
+581003,Sudislav nad Orlicí,151
+581011,Sudslava,170
+581038,Šedivec,203
+581046,Tatenice,922
+581054,Těchonín,609
+581062,Tisová,636
+581071,Třebovice,823
+581089,Újezd u Chocně,342
+581101,Velká Skrovnice,314
+581119,Verměřovice,802
+581127,Vlčkov,114
+581143,Voděrady,334
+581151,Vraclav,751
+581178,Výprachtice,973
+581186,Vysoké Mýto,12803
+581194,Zádolí,90
+581208,Záchlumí,807
+581216,Zálší,246
+581224,Zámrsk,760
+581232,Zářecká Lhota,214
+581259,Žamberk,5946
+581267,Žampach,297
+581275,Žichlínek,1007
+581283,Blansko,20603
+581291,Adamov,4726
+581313,Bedřichov,252
+581321,Běleč,211
+581330,Benešov,690
+581356,Borotín,423
+581364,Bořitov,1311
+581372,Boskovice,12782
+581381,Brťov-Jeneč,360
+581402,Brumov,261
+581429,Březina,1092
+581437,Bukovice,99
+581445,Bukovina,468
+581453,Bukovinka,655
+581461,Býkovice,283
+581470,Cetkovice,789
+581496,Černá Hora,2148
+581500,Černovice,372
+581518,Deštná,215
+581526,Dlouhá Lhota,137
+581534,Chrudichromy,222
+581542,Doubravice nad Svitavou,1350
+581551,Drnovice,1390
+581569,Habrůvka,433
+581577,Hluboké Dvory,111
+581593,Hodonín,191
+581615,Holštejn,168
+581631,Horní Poříčí,267
+581666,Jabloňany,421
+581682,Jedovnice,3039
+581721,Kněževes,178
+581739,Knínice,994
+581755,Kořenec,376
+581763,Kotvrdovice,917
+581771,Kozárov,127
+581780,Krasová,480
+581798,Krhov,164
+581801,Křetín,487
+581810,Křtěnov,212
+581828,Křtiny,842
+581836,Kulířov,167
+581844,Kunčina Ves,65
+581852,Kunice,209
+581861,Kuničky,264
+581879,Kunštát,2933
+581887,Lazinov,208
+581909,Lažany,475
+581917,Letovice,7236
+581925,Lhota Rapotina,428
+581933,Lhota u Lysic,136
+581941,Lhota u Olešnice,45
+581950,Lipovec,1205
+581968,Lipůvka,1550
+581976,Lomnice,1500
+581992,Lubě,103
+582018,Lysice,1991
+582026,Makov,51
+582034,Malá Lhota,166
+582042,Malá Roudka,219
+582069,Míchov,174
+582077,Milonice,169
+582085,Němčice,474
+582107,Nýrov,218
+582115,Obora,370
+582123,Ochoz u Tišnova,114
+582131,Okrouhlá,618
+582158,Olešnice,1642
+582166,Olomučany,1104
+582174,Osiky,135
+582182,Ostrov u Macochy,1110
+582191,Pamětice,273
+582204,Petrov,129
+582212,Petrovice,656
+582221,Prostřední Poříčí,263
+582239,Rájec-Jestřebí,3797
+582247,Ráječko,1438
+582255,Rašov,247
+582263,Rohozec,236
+582271,Rozseč nad Kunštátem,572
+582280,Rozsíčka,146
+582298,Rudice,983
+582310,Sebranice,703
+582328,Senetářov,614
+582336,Skalice nad Svitavou,676
+582344,Skrchov,125
+582352,Sloup,991
+582379,Strhaře,151
+582395,Sudice,473
+582409,Suchý,482
+582417,Sulíkov,312
+582433,Svinošice,398
+582441,Svitávka,1956
+582450,Synalov,118
+582468,Šebetov,841
+582476,Šebrov-Kateřina,852
+582484,Šošůvka,698
+582492,Štěchov,196
+582506,Tasovice,78
+582531,Uhřice,304
+582557,Újezd u Černé Hory,286
+582565,Unín,246
+582573,Úsobrno,424
+582581,Valchov,463
+582590,Vanovice,583
+582603,Vavřinec,912
+582611,Vážany,244
+582620,Stvolová,165
+582646,Velké Opatovice,3506
+582654,Vilémovice,357
+582662,Vísky,254
+582671,Voděrady,564
+582689,Vranová,408
+582701,Vysočany,794
+582727,Zbraslavec,232
+582735,Zhoř,75
+582743,Žďár,394
+582751,Žďárná,819
+582760,Žernovník,275
+582778,Žerůtky,84
+582786,Brno,438754
+582794,Babice nad Svitavou,1490
+582808,Babice u Rosic,806
+582824,Bílovice nad Svitavou,3812
+582832,Biskoupky,191
+582841,Blažovice,1261
+582859,Blučina,2300
+582875,Braníškov,214
+582883,Bratčice,702
+582891,Březina,367
+582913,Čebín,1994
+582921,Česká,1054
+582930,Čučice,455
+582948,Deblín,1147
+582956,Dolní Kounice,2620
+582964,Domašov,718
+582972,Drásov,2132
+582999,Hajany,721
+583014,Heroltice,237
+583022,Hlína,322
+583031,Holasice,1417
+583057,Hostěnice,846
+583065,Hradčany,679
+583081,Hrušovany u Brna,3591
+583090,Hvozdec,356
+583111,Chudčice,1028
+583120,Ivančice,10107
+583154,Javůrek,361
+583171,Jinačovice,823
+583189,Jiříkovice,1000
+583197,Kanice,1135
+583201,Ketkovice,640
+583219,Kobylnice,1273
+583227,Kovalovice,677
+583235,Kratochvilka,512
+583243,Kupařovice,392
+583251,Kuřim,12037
+583260,Lažánky,834
+583278,Ledce,267
+583286,Lelekovice,2073
+583294,Lesní Hluboké,283
+583308,Litostrov,138
+583316,Lomnička,677
+583324,Lukovany,678
+583332,Malešovice,844
+583341,Malhostovice,1040
+583359,Maršov,523
+583367,Medlov,905
+583375,Mělčany,498
+583383,Měnín,1924
+583391,Modřice,5869
+583405,Mokrá-Horákov,2962
+583413,Moravany,3642
+583421,Moravské Bránice,1004
+583430,Moravské Knínice,1163
+583448,Moutnice,1176
+583456,Nebovidy,888
+583464,Nelepeč-Žernůvka,74
+583472,Němčičky,347
+583481,Neslovice,1020
+583499,Nesvačilka,342
+583502,Nová Ves,853
+583511,Nové Bránice,996
+583529,Odrovice,224
+583537,Ochoz u Brna,1588
+583545,Omice,849
+583553,Opatovice,1186
+583561,Ořechov,2952
+583588,Oslavany,4903
+583596,Ostopovice,1799
+583600,Ostrovačice,842
+583634,Podolí,1444
+583651,Popovice,380
+583669,Popůvky,1911
+583677,Pozořice,2443
+583685,Prace,1017
+583693,Pravlov,703
+583707,Prštice,1017
+583715,Příbram na Moravě,651
+583723,Přibyslavice,567
+583731,Přísnotice,892
+583740,Radostice,797
+583758,Rajhrad,4224
+583766,Rajhradice,1594
+583774,Rebešovice,1108
+583782,Rosice,6888
+583791,Rozdrojovice,1103
+583804,Rudka,406
+583821,Řícmanice,848
+583839,Říčany,2189
+583847,Sentice,681
+583855,Silůvky,858
+583863,Sivice,1129
+583880,Sobotovice,666
+583898,Sokolnice,2528
+583901,Stanoviště,421
+583910,Střelice,3339
+583928,Svatoslav,466
+583936,Syrovice,2109
+583944,Šerkovice,342
+583952,Šlapanice,8069
+583961,Štěpánovice,496
+583979,Telnice,1689
+583987,Tetčice,1159
+583995,Těšany,1316
+584002,Tišnov,9404
+584011,Trboušany,393
+584029,Troubsko,2457
+584037,Tvarožná,1384
+584045,Újezd u Brna,3422
+584053,Újezd u Rosic,288
+584061,Unkovice,721
+584070,Úsuší,125
+584096,Velatice,789
+584100,Veverská Bítýška,3570
+584118,Veverské Knínice,1009
+584126,Viničné Šumice,1397
+584134,Vohančice,196
+584142,Vojkovice,1212
+584151,Vranov,937
+584169,Všechovice,279
+584177,Vysoké Popovice,786
+584185,Zakřany,814
+584193,Zálesná Zhoř,74
+584207,Zastávka,2539
+584215,Zbraslav,1294
+584223,Zbýšov,3723
+584231,Žabčice,1688
+584240,Žatčany,967
+584266,Želešice,1995
+584274,Železné,636
+584282,Židlochovice,3788
+584291,Břeclav,25563
+584304,Bavory,440
+584321,Boleradice,971
+584339,Borkovany,855
+584347,Bořetice,1404
+584355,Brod nad Dyjí,579
+584363,Brumovice,1028
+584371,Březí,1874
+584380,Bulhary,745
+584401,Diváky,506
+584410,Dobré Pole,458
+584428,Dolní Dunajovice,1753
+584436,Dolní Věstonice,319
+584444,Drnholec,1855
+584452,Hlohovec,1348
+584461,Horní Bojanovice,659
+584479,Horní Věstonice,534
+584487,Hrušky,1696
+584495,Hustopeče,6510
+584517,Ivaň,765
+584525,Jevišovka,706
+584541,Klentnice,498
+584550,Klobouky u Brna,2544
+584568,Kobylí,2031
+584576,Kostice,1925
+584584,Krumvíř,1300
+584592,Křepice,1358
+584622,Lanžhot,3744
+584631,Lednice,2250
+584649,Mikulov,7846
+584657,Milovice,506
+584665,Moravská Nová Ves,2723
+584673,Moravský Žižkov,1532
+584681,Morkůvky,532
+584703,Němčičky,769
+584711,Nikolčice,806
+584720,Nosislav,1411
+584746,Novosedly,1408
+584754,Nový Přerov,377
+584762,Pasohlávky,804
+584771,Pavlov,633
+584789,Perná,811
+584797,Podivín,3017
+584801,Pohořelice,6190
+584819,Popice,1020
+584835,Pouzdřany,798
+584843,Přibice,1106
+584851,Přítluky,790
+584860,Rakvice,2311
+584878,Sedlec,872
+584894,Starovice,1008
+584908,Starovičky,967
+584916,Strachotín,853
+584924,Šakvice,1597
+584932,Šitbořice,2132
+584941,Tvrdonice,2120
+584959,Týnec,1130
+584967,Uherčice,1130
+584975,Valtice,3717
+584983,Velké Bílovice,3923
+584991,Velké Hostěrádky,510
+585009,Velké Němčice,2090
+585017,Velké Pavlovice,3161
+585025,Vlasatice,959
+585033,Vranovice,2492
+585041,Vrbice,1093
+585050,Zaječí,1592
+585068,Zlín,77500
+585076,Biskupice,716
+585092,Bohuslavice u Zlína,753
+585106,Bratřejov,789
+585114,Brumov-Bylnice,5573
+585131,Březová,510
+585149,Březůvky,777
+585157,Dešná,209
+585165,Dobrkovice,249
+585173,Dolní Lhota,730
+585181,Doubravy,614
+585190,Drnovice,458
+585203,Držková,369
+585211,Fryšták,3934
+585220,Halenkovice,2053
+585238,Haluzice,83
+585246,Horní Lhota,617
+585254,Hostišová,576
+585262,Hrobice,482
+585271,Hřivínův Újezd,527
+585289,Hvozdná,1320
+585301,Jasenná,988
+585319,Jestřabí,280
+585327,Kaňovice,304
+585343,Kašava,1041
+585432,Loučka,431
+585441,Ludkovice,729
+585459,Luhačovice,5229
+585467,Lukov,1833
+585483,Lutonina,434
+585491,Machová,716
+585505,Mysločovice,731
+585513,Napajedla,7259
+585521,Návojná,704
+585530,Nedašov,1380
+585548,Nedašova Lhota,688
+585556,Neubuz,458
+585599,Otrokovice,17920
+585611,Podkopná Lhota,333
+585661,Provodov,790
+585670,Racková,841
+585726,Sazovice,919
+585734,Sehradice,674
+585751,Slavičín,6348
+585769,Slopné,558
+585777,Slušovice,3039
+585793,Spytihněv,1665
+585807,Šanov,477
+585815,Šarovy,277
+585831,Štítná nad Vláří-Popov,2150
+585858,Tlumačov,2483
+585866,Trnava,1203
+585874,Ublo,307
+585882,Újezd,1208
+585891,Valašské Klobouky,4998
+585912,Velký Ořechov,732
+585921,Veselá,869
+585939,Vizovice,4987
+585955,Vlachovice,1491
+585963,Vlčková,430
+585971,Všemina,1163
+585980,Vysoké Pole,869
+585998,Zádveřice-Raková,1580
+586005,Závist,164
+586013,Žlutava,1200
+586021,Hodonín,24387
+586030,Archlebov,874
+586048,Blatnice pod Svatým Antonínkem,1972
+586056,Blatnička,449
+586064,Světlá,256
+586072,Bukovany,703
+586081,Bzenec,4695
+586099,Čejč,1272
+586102,Čejkovice,2421
+586111,Čeložnice,426
+586129,Dambořice,1570
+586137,Dolní Bojanovice,3135
+586145,Domanín,1046
+586153,Dražůvky,265
+586161,Dubňany,6309
+586170,Hovorany,2186
+586188,Hroznová Lhota,1180
+586196,Hrubá Vrbka,645
+586200,Hýsly,414
+586218,Javorník,678
+586226,Ježov,707
+586234,Josefov,450
+586242,Karlín,190
+586251,Kelčany,257
+586269,Kněždub,1077
+586277,Kostelec,869
+586285,Kozojídky,567
+586293,Kuželov,404
+586307,Kyjov,10888
+586315,Labuty,162
+586323,Lipov,1473
+586331,Louka,942
+586340,Lovčice,847
+586358,Lužice,2972
+586366,Malá Vrbka,167
+586374,Mikulčice,2025
+586382,Milotice,1957
+586391,Moravany,713
+586404,Moravský Písek,2070
+586412,Mutěnice,3784
+586421,Násedlovice,848
+586439,Nechvalín,348
+586447,Nenkovice,479
+586455,Nová Lhota,642
+586463,Nový Poddvorov,237
+586471,Ostrovánky,231
+586480,Petrov,1343
+586498,Prušánky,2245
+586501,Radějov,861
+586510,Ratíškovice,4050
+586528,Rohatec,3580
+586536,Skalka,156
+586544,Skoronice,501
+586552,Sobůlky,857
+586561,Starý Poddvorov,955
+586579,Stavěšice,377
+586587,Strážnice,5412
+586595,Strážovice,621
+586609,Sudoměřice,1316
+586617,Suchov,507
+586625,Svatobořice-Mistřín,3591
+586633,Syrovín,364
+586641,Šardice,2180
+586650,Tasov,523
+586668,Těmice,939
+586676,Terezín,389
+586684,Tvarožná Lhota,941
+586692,Uhřice,777
+586706,Vacenovice,2213
+586714,Velká nad Veličkou,2850
+586722,Veselí nad Moravou,10956
+586731,Věteřov,550
+586749,Vlkoš,1047
+586757,Vnorovy,3009
+586765,Vracov,4602
+586773,Vřesovice,591
+586781,Žádovice,729
+586790,Žarošice,1145
+586803,Ždánice,2576
+586811,Želetice,531
+586820,Žeravice,1015
+586838,Žeraviny,187
+586846,Jihlava,55984
+586854,Arnolec,197
+586862,Batelov,2463
+586871,Lipová,365
+586889,Bílý Kámen,287
+586897,Bítovčice,405
+586901,Bohuslavice,145
+586919,Rudimov,246
+586927,Boršov,176
+586943,Brtnice,3871
+586951,Brzkov,356
+586960,Křekov,196
+586978,Cejle,508
+586986,Cerekvička-Rosice,242
+586994,Vlachova Lhota,219
+587001,Černíč,130
+587010,Dlouhá Brtnice,386
+587028,Dobronín,1906
+587036,Dobroutov,313
+587044,Dolní Cerekev,1262
+587052,Karlovice,236
+587061,Dolní Vilímeč,98
+587079,Doupě,106
+587087,Dudín,199
+587095,Dušejov,484
+587109,Dyjice,138
+587117,Čížov,300
+587125,Hladov,174
+587141,Hodice,716
+587150,Hojkov,164
+587168,Horní Dubenky,556
+587176,Rančířov,510
+587184,Borovná,84
+587192,Hostětice,158
+587206,Horní Myslová,93
+587214,Olší,77
+587222,Hubenov,145
+587231,Zadní Vydří,62
+587249,Jamné,599
+587257,Zástřizly,150
+587265,Jersín,198
+587273,Jezdovice,264
+587281,Ježená,125
+587290,Jihlávka,235
+587303,Jindřichovice,95
+587320,Kalhov,123
+587338,Kaliště,175
+587346,Kamenice,2023
+587354,Karolín,268
+587362,Kamenná,187
+587371,Klatovec,74
+587389,Knínice,198
+587397,Prasklice,258
+587401,Kostelec,1041
+587419,Kostelní Myslová,91
+587427,Kozlov,470
+587435,Krahulčí,646
+587443,Krasonice,230
+587451,Lhotka,100
+587460,Stropešín,126
+587478,Luka nad Jihlavou,3230
+587486,Malý Beranov,644
+587494,Markvartice,198
+587508,Měšín,270
+587516,Meziříčko,176
+587524,Milíčov,144
+587532,Mirošov,169
+587541,Mrákotín,879
+587559,Mysletice,134
+587567,Mysliboř,203
+587575,Nadějov,188
+587583,Nevcehle,229
+587591,Nová Říše,883
+587605,Lomy,134
+587613,Olšany,83
+587621,Opatov,206
+587630,Ořechov,76
+587648,Otín,89
+587656,Panenská Rozsíčka,261
+587664,Dolní Lažany,159
+587672,Panské Dubenky,147
+587681,Pavlov,416
+587699,Valdíkov,114
+587702,Plandry,190
+587711,Polná,5370
+587729,Nový Šaldorf-Sedlešovice,1894
+587737,Rodkov,112
+587745,Puklice,904
+587753,Tři Studně,103
+587761,Radkov,226
+587770,Milešín,87
+587788,Rantířov,471
+587796,Rohozná,419
+587800,Rozseč,187
+587818,Růžená,336
+587826,Rybné,124
+587834,Řásná,270
+587842,Křídla,370
+587851,Řídelov,87
+587869,Vlachovice,136
+587877,Sedlatice,58
+587885,Sedlejov,322
+587893,Velké Tresné,99
+587907,Katov,278
+587915,Stáj,190
+587923,Stará Říše,642
+587931,Stonařov,1092
+587940,Strachoňovice,90
+587958,Střítež,486
+587974,Nové Dvory,329
+587982,Suchá,257
+587991,Svojkovice,49
+588008,Šimanov,234
+588016,Cikháj,104
+588024,Telč,5237
+588032,Třešť,5865
+588041,Třeštice,162
+588059,Račín,144
+588067,Urbanov,123
+588075,Ústí,215
+588083,Vanov,84
+588091,Vanůvek,37
+588105,Vápovice,41
+588113,Velký Beranov,1333
+588121,Větrný Jeníkov,661
+588130,Věžnice,162
+588148,Věžnička,151
+588156,Vílanec,322
+588164,Volevčice,71
+588172,Vyskytná nad Jihlavou,989
+588181,Vysoké Studnice,422
+588199,Vystrčenovice,125
+588202,Záborná,250
+588211,Zbilidy,223
+588229,Zbinohy,125
+588237,Sazomín,271
+588245,Zdeňkov,61
+588253,Zhoř,488
+588261,Zvolenovice,82
+588270,Žatec,112
+588288,Ždírec,447
+588296,Kroměříž,28773
+588300,Bařice-Velké Těšany,457
+588318,Bělov,324
+588326,Bezměrov,546
+588334,Vysoké,209
+588342,Vícenice,202
+588377,Brusné,403
+588385,Břest,1004
+588393,Bystřice pod Hostýnem,8207
+588407,Cetechovice,203
+588431,Dřínov,437
+588458,Holešov,11790
+588474,Horní Lapač,291
+588482,Hoštice,157
+588491,Hulín,6598
+588504,Chomýž,367
+588512,Chropyně,4771
+588521,Kostelany,666
+588547,Chvalnov-Lísky,236
+588555,Jankovice,419
+588563,Jarohněvice,319
+588598,Komárno,267
+588601,Koryčany,2768
+588610,Kostelec u Holešova,988
+588628,Kunkovice,82
+588636,Kurovice,266
+588644,Kvasice,2230
+588652,Kyselovice,516
+588661,Lechotice,450
+588695,Litenčice,484
+588709,Loukov,955
+588717,Lubná,471
+588725,Ludslavice,523
+588733,Lutopecny,602
+588741,Martinice,874
+588750,Míškovice,730
+588768,Morkovice-Slížany,3023
+588784,Němčice,387
+588806,Nítkovice,242
+588814,Nová Dědina,443
+588822,Osíčko,472
+588831,Pacetluky,247
+588849,Pačlavice,872
+588865,Počenice-Tetětice,707
+588873,Podhradní Lhota,471
+588890,Pravčice,722
+588903,Prusinovice,1211
+588920,Rajnochovice,555
+588938,Rataje,1165
+588946,Roštění,680
+588954,Roštín,714
+588962,Rusava,595
+588971,Rymice,630
+588989,Skaštice,372
+588997,Slavkov pod Hostýnem,666
+589004,Soběsuky,402
+589039,Střílky,621
+589047,Střížovice,252
+589055,Sulimov,153
+589080,Troubky-Zdislavice,433
+589098,Třebětice,287
+589110,Uhřice,186
+589128,Věžky,459
+589136,Vítonice,390
+589152,Zahnašovice,319
+589161,Záříčí,767
+589187,Zborovice,1460
+589195,Zdounky,2116
+589217,Zlobice,608
+589225,Žalkovice,602
+589233,Žeranovice,820
+589250,Prostějov,44560
+589268,Bedihošť,1176
+589276,Bílovice-Lutotín,518
+589284,Biskupice,317
+589292,Bohuslavice,460
+589306,Bousín,131
+589314,Brodek u Konice,812
+589322,Brodek u Prostějova,1508
+589331,Březsko,209
+589349,Budětsko,429
+589357,Buková,295
+589365,Čehovice,534
+589381,Čechy pod Kosířem,1136
+589390,Čelčice,526
+589403,Čelechovice na Hané,1348
+589420,Dětkovice,549
+589438,Dobrochov,367
+589446,Dobromilice,842
+589454,Doloplazy,551
+589462,Drahany,523
+589489,Dřevnovice,460
+589497,Dzbel,255
+589501,Hluchov,355
+589519,Horní Štěpánov,901
+589527,Hradčany-Kobeřice,411
+589535,Hrdibořice,211
+589543,Hrubčice,865
+589560,Hvozd,661
+589578,Ivaň,475
+589586,Jesenec,288
+589594,Kladky,356
+589608,Klenovice na Hané,842
+589616,Klopotovice,306
+589624,Konice,2725
+589632,Kostelec na Hané,2877
+589641,Koválovice-Osíčany,271
+589659,Kralice na Hané,1727
+589667,Krumsín,598
+589675,Laškov,579
+589683,Lešany,405
+589691,Lipová,724
+589705,Ludmírov,539
+589713,Malé Hradisko,393
+589721,Mořice,539
+589730,Mostkovice,1670
+589748,Myslejovice,685
+589756,Němčice nad Hanou,1961
+589764,Nezamyslice,1507
+589772,Niva,339
+589799,Obědkovice,277
+589802,Ohrozim,485
+589811,Ochoz,206
+589829,Olšany u Prostějova,1896
+589837,Ondratice,363
+589845,Otaslavice,1330
+589853,Otinoves,284
+589870,Pěnčín,761
+589888,Pivín,765
+589896,Plumlov,2306
+589918,Prostějovičky,318
+589926,Protivanov,1102
+589934,Přemyslovice,1232
+589942,Ptení,1107
+589951,Raková u Konice,198
+589969,Rakůvka,112
+589977,Rozstání,634
+589993,Skalka,275
+590002,Skřípov,334
+590011,Slatinky,604
+590029,Smržice,1684
+590045,Srbce,78
+590053,Stařechovice,553
+590061,Stínava,172
+590070,Stražisko,459
+590088,Suchdol,580
+590096,Šubířov,257
+590100,Tištín,478
+590118,Tvorovice,303
+590126,Určice,1424
+590134,Víceměřice,580
+590142,Vícov,572
+590151,Vitčice,186
+590177,Vranovice-Kelčice,630
+590185,Vrbátky,1752
+590193,Vrchoslavice,619
+590207,Vřesovice,584
+590215,Výšovice,611
+590223,Zdětín,403
+590240,Želeč,587
+590266,Třebíč,35046
+590274,Babice,215
+590282,Bačice,201
+590304,Benetice,196
+590312,Biskupice-Pulkov,260
+590321,Blatnice,380
+590347,Bochovice,153
+590363,Bransouze,214
+590371,Brtnička,102
+590380,Březník,700
+590401,Budišov,1209
+590410,Budkov,359
+590428,Cidlina,94
+590436,Čáslavice,564
+590444,Čechočovice,347
+590452,Čechtín,315
+590461,Červená Lhota,186
+590479,Číhalín,242
+590487,Číchov,222
+590495,Čikov,199
+590509,Číměř,234
+590517,Dalešice,572
+590525,Dědice,143
+590533,Dešov,460
+590550,Dolní Vilémovice,435
+590568,Domamil,316
+590576,Dukovany,860
+590584,Hartvíkovice,578
+590592,Heraltice,387
+590614,Hluboké,213
+590622,Hodov,312
+590631,Horní Heřmanice,144
+590649,Horní Újezd,252
+590657,Horní Vilémovice,79
+590665,Hornice,67
+590673,Hrotovice,1805
+590681,Hrutov,104
+590690,Hvězdoňovice,109
+590703,Chlístov,303
+590711,Chlum,151
+590746,Jakubov u Moravských Budějovic,685
+590754,Jaroměřice nad Rokytnou,4145
+590762,Jasenice,187
+590789,Jemnice,4026
+590797,Jinošov,276
+590801,Kamenná,225
+590819,Kdousov,120
+590827,Kladeruby nad Oslavou,204
+590835,Klučov,173
+590843,Kněžice,1424
+590851,Kojatice,251
+590860,Kojetice,468
+590878,Komárovice,123
+590886,Koněšín,518
+590894,Kostníky,197
+590908,Kouty,404
+590916,Kozlany,137
+590941,Kralice nad Oslavou,1026
+590959,Kramolín,134
+590967,Krhov,181
+590975,Krokočín,212
+590983,Lesná,98
+590991,Lesní Jakubov,123
+591009,Lesonice,493
+591025,Lhánice,174
+591041,Lipník,430
+591068,Litovany,124
+591092,Loukovice,128
+591114,Markvartice,290
+591122,Mastník,214
+591149,Meziříčko,90
+591157,Mikulovice,210
+591165,Mladoňovice,403
+591173,Mohelno,1392
+591181,Moravské Budějovice,7178
+591190,Myslibořice,693
+591211,Náměšť nad Oslavou,4876
+591220,Nárameč,354
+591238,Nimpšov,58
+591246,Nová Ves,266
+591254,Nové Syrovice,936
+591262,Nový Telečkov,100
+591289,Odunec,96
+591297,Okarec,101
+591301,Okříšky,2040
+591319,Opatov,768
+591327,Oponešice,183
+591335,Ostašov,187
+591360,Petrovice,420
+591378,Petrůvky,134
+591394,Police,321
+591408,Popůvky,68
+591416,Pozďatín,166
+591424,Přeckov,76
+591432,Předín,685
+591441,Přešovice,136
+591459,Přibyslavice,795
+591491,Pucov,170
+591505,Pyšel,480
+591521,Račice,88
+591548,Radkovice u Hrotovic,333
+591556,Radonín,90
+591564,Radošov,162
+591581,Rapotice,544
+591602,Rohy,117
+591611,Rokytnice nad Rokytnou,839
+591629,Rouchovany,1216
+591637,Rudíkov,774
+591645,Římov,423
+591661,Senorady,394
+591688,Slavětice,222
+591700,Slavičky,302
+591726,Smrk,316
+591742,Stařeč,1697
+591769,Studenec,635
+591777,Studnice,132
+591785,Sudice,345
+591793,Svatoslav,267
+591807,Šebkovice,493
+591815,Štěměchy,311
+591823,Štěpkov,111
+591831,Tasov,685
+591840,Trnava,768
+591858,Třebelovice,430
+591866,Třebenice,473
+591874,Valeč,851
+591904,Vladislav,1179
+591912,Vlčatín,150
+591939,Výčapy,873
+591947,Zahrádka,142
+591955,Zárubice,131
+591963,Zašovice,138
+591980,Zvěrkovice,221
+591998,Želetava,1507
+592005,Uherské Hradiště,25708
+592013,Babice,1896
+592021,Bánov,2234
+592030,Bílovice,1970
+592048,Bojkovice,4505
+592056,Boršice u Blatnice,828
+592064,Boršice,2254
+592072,Břestek,891
+592081,Březolupy,1742
+592099,Březová,1028
+592102,Buchlovice,2440
+592111,Bystřice pod Lopeníkem,881
+592137,Částkov,382
+592145,Dolní Němčí,2976
+592153,Drslavice,521
+592170,Hluk,4380
+592188,Horní Němčí,842
+592196,Hostějov,42
+592200,Hradčovice,1032
+592218,Huštěnovice,1017
+592226,Jalubí,1833
+592234,Jankovice,459
+592251,Kelníky,166
+592269,Kněžpole,1067
+592277,Komňa,529
+592285,Korytná,922
+592293,Kostelany nad Moravou,904
+592307,Košíky,436
+592323,Kudlovice,999
+592340,Lopeník,242
+592366,Medlovice,455
+592382,Mistřice,1197
+592391,Modrá,711
+592404,Nedachlebice,790
+592412,Nedakonice,1645
+592421,Nezdenice,723
+592439,Nivnice,3446
+592447,Ořechov,799
+592455,Ostrožská Lhota,1510
+592463,Ostrožská Nová Ves,3490
+592471,Osvětimany,899
+592480,Pašovice,720
+592498,Pitín,928
+592501,Podolí,907
+592510,Polešovice,2075
+592528,Popovice,996
+592536,Prakšice,1020
+592552,Rudice,447
+592561,Salaš,421
+592579,Slavkov,734
+592587,Staré Hutě,137
+592609,Starý Hrozenkov,815
+592617,Strání,3501
+592625,Stříbrnice,439
+592633,Stupava,167
+592641,Suchá Loz,1214
+592650,Sušice,677
+592668,Svárov,233
+592676,Šumice,1651
+592692,Topolná,1615
+592706,Traplice,1219
+592714,Tučapy,268
+592722,Tupesy,1124
+592731,Uherský Brod,16855
+592749,Uherský Ostroh,4361
+592757,Újezdec,271
+592773,Vápenice,196
+592781,Vážany,441
+592790,Velehrad,1159
+592803,Veletiny,536
+592820,Vlčnov,3025
+592838,Vyškovec,192
+592846,Záhorovice,1054
+592854,Zlámanec,338
+592862,Zlechov,1646
+592871,Žítková,195
+592889,Vyškov,21179
+592897,Bohaté Málkovice,241
+592901,Bohdalice-Pavlovice,977
+592919,Bošovice,1267
+592927,Brankovice,930
+592935,Březina,0
+592943,Bučovice,7029
+592978,Dětkovice,283
+592986,Dobročkovice,237
+592994,Dražovice,960
+593001,Drnovice,2439
+593010,Drysice,632
+593028,Habrovany,938
+593036,Hlubočany,553
+593044,Hodějice,1098
+593052,Hostěrádky-Rešov,852
+593061,Hoštice-Heroltice,626
+593079,Hrušky,790
+593087,Hvězdlice,590
+593095,Chvalkovice,291
+593117,Ivanovice na Hané,3035
+593125,Ježkovice,397
+593141,Kobeřice u Brna,727
+593150,Kojátky,379
+593168,Komořany,774
+593184,Kožušice,110
+593192,Krásensko,433
+593214,Křenovice,2106
+593222,Křižanovice,861
+593231,Křižanovice u Vyškova,144
+593249,Kučerov,497
+593257,Letonice,1402
+593265,Lovčičky,757
+593273,Luleč,1000
+593281,Lysovice,310
+593290,Malínky,152
+593320,Milešovice,727
+593338,Milonice,361
+593346,Moravské Málkovice,594
+593354,Mouchnice,323
+593371,Němčany,821
+593389,Nemochovice,332
+593397,Nemojany,894
+593401,Nemotice,432
+593419,Nesovice,1136
+593427,Nevojice,428
+593435,Nížkovice,807
+593443,Nové Sady,105
+593460,Orlovice,306
+593478,Otnice,1593
+593486,Podivice,165
+593494,Prusy-Boškůvky,728
+593508,Pustiměř,1953
+593516,Račice-Pístovice,1362
+593524,Radslavice,461
+593532,Rašovice,705
+593559,Rousínov,6110
+593567,Ruprechtov,653
+593583,Slavkov u Brna,7401
+593591,Snovídky,339
+593605,Studnice,511
+593613,Šaratice,1079
+593621,Švábenice,1053
+593630,Topolany,382
+593648,Tučapy,663
+593656,Vážany,447
+593664,Vážany nad Litavou,775
+593681,Velešovice,1248
+593699,Zbýšov,723
+593702,Zelená Hora,335
+593711,Znojmo,35103
+593729,Bantice,299
+593737,Běhařovice,381
+593745,Bezkov,231
+593753,Bítov,148
+593761,Blanné,79
+593770,Blížkovice,1226
+593788,Bohutice,687
+593796,Bojanovice,184
+593800,Borotice,422
+593818,Boskovštejn,179
+593826,Božice,1643
+593834,Branišovice,646
+593842,Břežany,821
+593851,Citonice,624
+593869,Ctidružice,284
+593877,Čejkovice,246
+593885,Čermákovice,103
+593893,Černín,163
+593907,Damnice,388
+593923,Dobelice,259
+593931,Dobřínsko,408
+593958,Dolenice,139
+593966,Dolní Dubňany,476
+593974,Dyjákovice,937
+593982,Dyjákovičky,596
+593991,Dyje,512
+594008,Džbánice,135
+594016,Grešlové Mýto,220
+594024,Havraníky,316
+594032,Hevlín,1506
+594041,Hluboké Mašůvky,854
+594059,Hnanice,370
+594067,Hodonice,1781
+594075,Horní Břečkov,270
+594083,Horní Dubňany,285
+594091,Horní Dunajovice,666
+594105,Horní Kounice,298
+594113,Hostěradice,1700
+594121,Hostim,400
+594130,Hrabětice,917
+594148,Hrádek,939
+594156,Hrušovany nad Jevišovkou,3469
+594164,Chvalatice,108
+594172,Chvalovice,713
+594181,Jamolice,452
+594199,Jaroslavice,1266
+594202,Jevišovice,1173
+594211,Jezeřany-Maršovice,803
+594229,Jiřice u Miroslavi,467
+594237,Kadov,154
+594253,Korolupy,161
+594261,Kravsko,597
+594270,Krhovice,638
+594288,Křepice,119
+594296,Kubšice,181
+594300,Kuchařovice,913
+594318,Kyjovice,159
+594326,Lančov,215
+594334,Lechovice,583
+594342,Lesná,260
+594351,Lesonice,259
+594369,Litobratřice,516
+594377,Loděnice,619
+594385,Lubnice,58
+594393,Lukov,261
+594407,Mackovice,391
+594415,Mašovice,551
+594423,Medlice,166
+594431,Mikulovice,659
+594440,Milíčovice,204
+594458,Miroslav,3092
+594466,Miroslavské Knínice,354
+594474,Morašice,222
+594482,Moravský Krumlov,5749
+594512,Našiměřice,206
+594521,Němčičky,90
+594555,Olbramkostel,542
+594563,Olbramovice,1172
+594571,Oleksovice,674
+594580,Onšov,79
+594598,Oslnovice,68
+594601,Pavlice,518
+594610,Petrovice,387
+594628,Plaveč,462
+594636,Podhradí nad Dyjí,46
+594644,Podmolí,164
+594652,Podmyče,112
+594679,Práče,820
+594687,Pravice,376
+594695,Prokopov,106
+594709,Prosiměřice,877
+594725,Rešice,321
+594733,Rozkoš,177
+594741,Rudlice,103
+594750,Rybníky,451
+594768,Skalice,521
+594776,Slatina,242
+594784,Slup,548
+594792,Stálky,118
+594806,Starý Petřín,231
+594814,Stošíkovice na Louce,327
+594822,Strachotice,1042
+594831,Střelice,178
+594849,Suchohrdly u Miroslavi,540
+594865,Šafov,149
+594873,Šanov,1742
+594881,Šatov,1181
+594890,Štítary,663
+594903,Šumice,316
+594911,Šumná,640
+594920,Tasovice,1436
+594938,Tavíkovice,558
+594946,Těšetice,641
+594954,Trnové Pole,116
+594962,Troskotovice,765
+594971,Trstěnice,532
+594989,Tulešice,208
+594997,Tvořihráz,433
+595004,Uherčice,375
+595012,Újezd,89
+595021,Únanov,1299
+595039,Valtrovice,423
+595047,Vedrovice,921
+595055,Vémyslice,700
+595063,Vevčice,68
+595071,Višňové,1088
+595080,Vítonice,287
+595098,Vranov nad Dyjí,823
+595101,Vranovská Ves,295
+595110,Vratěnín,281
+595128,Vrbovec,1335
+595136,Výrovice,174
+595144,Vysočany,93
+595152,Zálesí,155
+595161,Zblovice,37
+595179,Želetice,312
+595187,Žerotice,353
+595195,Žerůtky,288
+595209,Žďár nad Sázavou,20801
+595217,Baliny,137
+595241,Blažkov,270
+595250,Blízkov,342
+595268,Bobrová,898
+595276,Bobrůvka,244
+595284,Bohdalec,284
+595292,Bohdalov,1209
+595306,Bohuňov,294
+595314,Borač,351
+595322,Borovnice,194
+595331,Borovník,111
+595349,Březejc,161
+595357,Březí,218
+595365,Březí nad Oslavou,282
+595381,Březské,183
+595390,Budeč,182
+595403,Bukov,191
+595411,Bystřice nad Pernštejnem,8001
+595420,Býšovec,180
+595438,Černá,310
+595446,Černvír,138
+595454,Dalečín,678
+595462,Daňkovice,175
+595471,Dlouhé,256
+595489,Dobrá Voda,414
+595501,Dolní Heřmanice,585
+595519,Dolní Libochová,136
+595527,Dolní Loučky,1336
+595535,Dolní Rožínka,590
+595551,Doubravník,888
+595560,Drahonín,112
+595578,Fryšava pod Žákovou horou,326
+595586,Hamry nad Sázavou,1601
+595594,Herálec,1338
+595608,Heřmanov,234
+595624,Hodíškov,157
+595641,Bory,775
+595659,Horní Libochová,196
+595667,Horní Loučky,314
+595675,Horní Radslavice,99
+595683,Horní Rožínka,90
+595705,Chlum-Korouhvice,39
+595713,Chlumek,160
+595721,Chlumětín,231
+595730,Jabloňov,353
+595748,Javorek,104
+595756,Jámy,662
+595772,Jimramov,1185
+595802,Jívoví,288
+595811,Kadolec,164
+595829,Kadov,153
+595837,Kaly,314
+595845,Karlov,122
+595853,Kněževes,173
+595861,Koroužné,246
+595870,Kotlasy,110
+595888,Kozlov,195
+595896,Krásné,121
+595900,Krásněves,287
+595918,Křižánky,406
+595926,Křižanov,1849
+595934,Křižínkov,225
+595951,Křoví,654
+595969,Kuklík,197
+595977,Kundratice,188
+595985,Kuřimská Nová Ves,156
+595993,Kuřimské Jestřabí,179
+596001,Kyjov,52
+596019,Lavičky,708
+596035,Lhotka,228
+596051,Lísek,358
+596060,Líšná,51
+596078,Lubné,52
+596086,Malá Losenice,281
+596094,Martinice,475
+596108,Matějov,201
+596116,Měřín,2029
+596132,Mirošov,141
+596141,Moravec,699
+596159,Moravecké Pavlovice,50
+596175,Nedvědice,1309
+596183,Netín,386
+596191,Níhov,264
+596205,Nížkov,969
+596213,Nová Ves,157
+596221,Nová Ves u Nového Města na Moravě,671
+596230,Nové Město na Moravě,10021
+596248,Nové Sady,252
+596256,Nové Veselí,1360
+596264,Nový Jimramov,66
+596272,Nyklovice,180
+596281,Obyčtov,457
+596302,Olší,359
+596329,Ořechov,351
+596337,Oslavice,755
+596345,Osová Bítýška,973
+596353,Osové,100
+596361,Ostrov nad Oslavou,1022
+596370,Otín,335
+596388,Pavlínov,283
+596396,Pavlov,354
+596400,Pernštejnské Jestřabí,212
+596418,Petráveč,308
+596434,Písečné,201
+596442,Počítky,240
+596451,Poděšín,263
+596469,Podolí,100
+596477,Pokojov,143
+596485,Polnička,807
+596493,Prosetín,361
+596507,Račice,48
+596515,Radenice,169
+596523,Radešín,125
+596531,Radešínská Svratka,618
+596540,Radňoves,98
+596558,Radňovice,345
+596566,Radostín,160
+596574,Radostín nad Oslavou,961
+596582,Rojetín,84
+596604,Rousměrov,102
+596612,Rovečné,602
+596639,Rozseč,89
+596647,Rozsochy,680
+596655,Rožná,831
+596663,Ruda,422
+596671,Rudolec,238
+596680,Řečice,464
+596698,Řikonín,60
+596701,Sázava,680
+596710,Sejřek,174
+596728,Sirákov,270
+596736,Sklené,105
+596744,Sklené nad Oslavou,238
+596752,Skorotice,130
+596761,Skřinářov,151
+596787,Sněžné,777
+596795,Spělkov,35
+596809,Strachujov,127
+596817,Stránecká Zhoř,604
+596825,Strážek,857
+596833,Sulkovec,162
+596841,Světnov,458
+596850,Sviny,121
+596868,Svratka,1378
+596876,Škrdlovice,739
+596884,Štěpánov nad Svratkou,721
+596892,Tišnovská Nová Ves,103
+596906,Uhřínov,399
+596914,Ujčov,463
+596922,Újezd,286
+596931,Unčín,205
+596949,Vatín,306
+596957,Věcov,712
+596965,Věchnov,330
+596973,Velká Bíteš,5553
+596981,Velká Losenice,1222
+596990,Velké Janovice,139
+597007,Velké Meziříčí,11772
+597015,Vepřová,448
+597031,Věstín,162
+597040,Věžná,239
+597058,Vídeň,461
+597066,Vidonín,171
+597074,Vír,665
+597082,Vlkov,283
+597091,Vojnův Městec,809
+597104,Vratislávka,89
+597112,Záblatí,282
+597121,Zadní Zhořec,150
+597139,Znětínek,213
+597147,Zubří,538
+597155,Zvole,658
+597163,Ždánice,241
+597171,Žďárec,383
+597180,Bruntál,15635
+597198,Bílčice,228
+597201,Bohušov,402
+597210,Brantice,1433
+597228,Břidličná,3004
+597252,Dětřichov nad Bystřicí,403
+597287,Dolní Moravice,378
+597317,Dvorce,1298
+597325,Heřmanovice,346
+597341,Holčovice,759
+597350,Horní Benešov,2267
+597368,Horní Město,829
+597392,Hošťálkovy,647
+597414,Huzová,593
+597431,Janov,262
+597449,Jindřichov,1139
+597457,Jiříkov,354
+597473,Karlova Studánka,175
+597481,Karlovice,993
+597511,Krasov,357
+597520,Krnov,23121
+597538,Křišťanovice,238
+597546,Leskovec nad Moravicí,453
+597554,Lichnov,1075
+597571,Liptaň,479
+597589,Lomnice,496
+597601,Malá Morávka,663
+597635,Město Albrechtice,3439
+597678,Moravský Beroun,2908
+597686,Norberčany,259
+597716,Osoblaha,1038
+597724,Razová,513
+597741,Roudno,214
+597775,Rusín,135
+597783,Rýmařov,8000
+597791,Ryžoviště,598
+597813,Slezské Rudoltice,512
+597821,Sosnová,415
+597872,Světlá Hora,1397
+597881,Svobodné Heřmanice,564
+597899,Široká Niva,561
+597911,Třemešná,901
+597937,Úvalno,1011
+597945,Václavov u Bruntálu,506
+597961,Vrbno pod Pradědem,4892
+597970,Vysoká,344
+597988,Zátor,1189
+597996,Zlaté Hory,3857
+598003,Frýdek-Místek,55268
+598011,Baška,4141
+598020,Bílá,294
+598038,Brušperk,4243
+598046,Bruzovice,1017
+598062,Bystřice,5416
+598071,Čeladná,3034
+598089,Dobrá,3334
+598101,Dolní Domaslavice,1488
+598135,Fryčovice,2473
+598143,Frýdlant nad Ostravicí,10097
+598160,Hnojník,1513
+598178,Horní Bludovice,2612
+598232,Hrčava,257
+598241,Pětikozly,93
+598259,Jablunkov,5417
+598267,Modletice,631
+598275,Kaňovice,377
+598283,Sedlec,594
+598291,Čakovičky,766
+598305,Svémyslice,608
+598313,Trnová,631
+598321,Kozlovice,3157
+598330,Tušovice,101
+598348,Krmelín,2399
+598356,Kunčice pod Ondřejníkem,2532
+598364,Lhotka,609
+598372,Ostrov,162
+598381,Dubenec,380
+598399,Lučina,1651
+598402,Háje,601
+598411,Lhota u Příbramě,502
+598429,Trhové Dušníky,732
+598437,Vševily,144
+598445,Morávka,1347
+598453,Mosty u Jablunkova,3761
+598461,Kňovice,337
+598470,Osečany,275
+598488,Radíč,238
+598496,Šípy,158
+598500,Krty,127
+598518,Žďár,129
+598526,Roztoky,1052
+598542,Ostravice,2606
+598551,Palkovice,3585
+598569,Paskov,4012
+598577,Přerubenice,90
+598585,Nezabudice,94
+598593,Heřmaň,213
+598607,Hlincová Hora,501
+598615,Modrá Hůrka,104
+598623,Mojné,314
+598631,Kamenný Malíkov,80
+598640,Vlčetínec,51
+598658,Horní Meziříčko,111
+598666,Zlátenka,45
+598674,Sedliště,1753
+598691,Hukvaldy,2249
+598704,Čížkov,141
+598712,Kojčice,359
+598721,Libkova Voda,273
+598739,Stará Ves nad Ondřejnicí,3038
+598747,Staré Hamry,571
+598755,Putimov,284
+598763,Svépravice,115
+598771,Syrov,59
+598780,Borovany,213
+598798,Šenov,6705
+598801,Květov,119
+598810,Třinec,34924
+598828,Osek,149
+598836,Václavovice,2177
+598844,Vlastec,237
+598852,Vlksice,147
+598861,Žďár,261
+598879,Vratimov,7560
+598887,Pivkovice,91
+598895,Bezdědovice,396
+598909,Skály,80
+598917,Karviná,50981
+598925,Albrechtice,3905
+598933,Český Těšín,24019
+598941,Dětmarovice,4623
+598950,Lažánky,116
+598968,Dolní Lutyně,5430
+598976,Čenkov u Bechyně,61
+598992,Hodětín,95
+599000,Záhoří,73
+599026,Slapsko,130
+599034,Zhoř u Mladé Vožice,109
+599042,Slapy,513
+599051,Bohumín,21119
+599069,Orlová,28573
+599077,Petrovice u Karviné,5137
+599085,Petřvald,7574
+599107,Rychvald,7905
+599115,Řípec,340
+599123,Ústrašice,414
+599131,Nová Ves,151
+599140,Stonava,1811
+599158,Těrlicko,4977
+599166,Němčice,139
+599174,Močerady,78
+599182,Pařezov,226
+599191,Nový Jičín,23954
+599204,Korkyně,144
+599212,Bartošovice,1774
+599221,Popovičky,498
+599239,Vokov,211
+599247,Bílovec,7567
+599255,Mezná,112
+599263,Sedlečko u Soběslavě,224
+599271,Zlukov,302
+599280,Komárov,130
+599298,Drahenice,163
+599301,Černíky,175
+599344,Frenštát pod Radhoštěm,10797
+599352,Fulnek,5573
+599361,Strojetice,143
+599379,Stranný,120
+599387,Soutice,271
+599395,Ostrov,76
+599409,Hodslavice,1723
+599417,Železná,326
+599425,Želenice,210
+599433,Svárov,627
+599441,Stradonice,145
+599450,Grunta,100
+599468,Jeseník nad Odrou,1969
+599476,Církvice,191
+599484,Krychnov,108
+599492,Újezdec,140
+599506,Jistebník,1810
+599514,Březovice,373
+599522,Husí Lhota,161
+599531,Horní Slivno,380
+599549,Klimkovice,4540
+599557,Koryta,119
+599565,Kopřivnice,22097
+599573,Sezemice,129
+599581,Jiřice,318
+599590,Podmoky,208
+599603,Lichnov,1610
+599611,Vrbice,184
+599620,Chleby,453
+599638,Hrubý Jeseník,615
+599646,Luboměř,405
+599654,Nový Dvůr,72
+599662,Oseček,180
+599671,Čilec,244
+599689,Mořkov,2447
+599697,Zbožíčko,269
+599701,Odry,7480
+599719,Tehovec,695
+599727,Karlík,511
+599735,Březová-Oleško,1489
+599743,Petřvald,1783
+599751,Modřovice,109
+599760,Račice,171
+599778,Závraty,65
+599808,Příbor,8551
+599832,Sedlnice,1865
+599867,Spálov,914
+599905,Starý Jičín,3040
+599921,Studénka,9550
+599930,Suchdol nad Odrou,2917
+599948,Štramberk,3542
+599956,Tichá,2053
+599964,Tísek,988
+599999,Trojanovice,2820
